@@ -139,3 +139,77 @@ def send_notification(listings: list) -> None:
     with smtplib.SMTP_SSL("smtp.gmail.com", 465) as server:
         server.login(gmail_address, app_password)
         server.sendmail(gmail_address, [EMAIL_TO], msg.as_string())
+
+
+# ---------------------------------------------------------------------
+# V2: upozornění podle potenciálního zisku
+# ---------------------------------------------------------------------
+def _czk(v):
+    return f"{v:,.0f} Kč".replace(",", " ")
+
+
+def _alert_rows(items: list):
+    rows = []
+    for r in items:
+        hist = ""
+        if len(r.get("prices", [])) > 1:
+            hist = " → ".join(f"{p[0][5:]}: {p[1]/1e6:.2f} M".replace(".", ",") for p in r["prices"])
+        rows.append({
+            "title": f"[{r.get('source')}] {r.get('title')}",
+            "town": r.get("town") or r.get("location") or "",
+            "price": _czk(r["price_czk"]),
+            "area": r.get("area_m2"),
+            "ppm": _czk(r["price_per_m2"]) + "/m²" if r.get("price_per_m2") else "",
+            "profit": _czk(r["profit"]),
+            "sale": _czk(r["sale_price"]),
+            "ref": f"{_czk(r['arv_ppm'])}/m² ({r.get('arv_level')}, jistota {r.get('confidence')})",
+            "cond": r.get("condition") or "stav neověřen",
+            "drop": r.get("price_drop"),
+            "pros": "; ".join(r.get("pros") or []), "cons": "; ".join(r.get("cons") or []),
+            "pub": r.get("published") or r.get("first_seen") or "",
+            "hist": hist, "url": r["url"],
+        })
+    return rows
+
+
+def send_profit_alert(items: list, web_url: str = "") -> None:
+    if not items:
+        return
+    gmail_address = os.environ.get("GMAIL_ADDRESS", EMAIL_FROM)
+    app_password = os.environ.get("GMAIL_APP_PASSWORD")
+    if not app_password:
+        raise RuntimeError("Chybí GMAIL_APP_PASSWORD.")
+
+    rows = _alert_rows(items)
+    text, parts = [], []
+    for r in rows:
+        drop = " ⬇ SNÍŽENÁ CENA" if r["drop"] else ""
+        text.append(f"• Zisk {r['profit']}{drop}\n  {r['title']} – {r['town']}\n"
+                    f"  Cena {r['price']}, {r['area']} m², {r['ppm']}\n"
+                    f"  Odhad prodeje {r['sale']} · ref. {r['ref']} · {r['cond']}\n"
+                    + (f"  Vývoj ceny: {r['hist']}\n" if r["hist"] else "")
+                    + f"  Zveřejněno/viděno: {r['pub']}\n"
+                    + (f"  ＋ {r['pros']}\n" if r["pros"] else "") + (f"  － {r['cons']}\n" if r["cons"] else "")
+                    + f"  {r['url']}\n")
+        e = html.escape
+        parts.append(f"""<li style="margin-bottom:14px;"><b>Zisk {e(r['profit'])}</b>{' ⬇ <b>snížená cena</b>' if r['drop'] else ''}<br>
+          {e(r['title'])} – {e(r['town'])}<br>
+          Cena {e(r['price'])}, {r['area']} m², <b>{e(r['ppm'])}</b><br>
+          Odhad prodeje {e(r['sale'])} · ref. {e(r['ref'])} · {e(r['cond'])}<br>
+          {('Vývoj ceny: ' + e(r['hist']) + '<br>') if r['hist'] else ''}
+          Zveřejněno/viděno: {e(r['pub'])}<br>
+          {('<span style="color:#1f6f5c">＋ ' + e(r['pros']) + '</span><br>') if r['pros'] else ''}
+          {('<span style="color:#a33a2a">－ ' + e(r['cons']) + '</span><br>') if r['cons'] else ''}
+          <a href="{e(r['url'])}">{e(r['url'])}</a></li>""")
+    footer = f"Celý přehled: {web_url}" if web_url else ""
+    msg = MIMEMultipart("alternative")
+    msg["From"] = gmail_address
+    msg["To"] = EMAIL_TO
+    msg["Subject"] = f"🏠 Flip radar: {len(rows)} × zisk nad limit (max {rows[0]['profit']})"
+    msg.attach(MIMEText("\n".join(text) + "\n" + footer, "plain", "utf-8"))
+    msg.attach(MIMEText(
+        f"<html><body style=\"font-family:Arial,sans-serif;font-size:14px;\"><ul style=\"padding-left:20px;\">"
+        f"{''.join(parts)}</ul><p>{html.escape(footer)}</p></body></html>", "html", "utf-8"))
+    with smtplib.SMTP_SSL("smtp.gmail.com", 465) as server:
+        server.login(gmail_address, app_password)
+        server.sendmail(gmail_address, [EMAIL_TO], msg.as_string())

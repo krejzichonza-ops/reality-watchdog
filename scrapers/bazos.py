@@ -30,6 +30,8 @@ LOCATION_SLUGS = {
     "brno": "prodej-bytu-brno",
     "hradec-kralove": "prodej-bytu-hradec-kralove",
     "pardubice": "prodej-bytu-pardubice",
+    "rychnov-nad-kneznou": "prodej-bytu-rychnov-nad-kneznou",
+    "usti-nad-orlici": "prodej-bytu-usti-nad-orlici",
 }
 
 PRICE_RE = re.compile(r"([\d\s]{4,})\s*Kč")

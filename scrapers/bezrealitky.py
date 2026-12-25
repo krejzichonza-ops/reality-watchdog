@@ -30,6 +30,8 @@ LOCATION_SLUGS = {
     "brno": "okres-brno-mesto",
     "hradec-kralove": "okres-hradec-kralove",
     "pardubice": "okres-pardubice",
+    "rychnov-nad-kneznou": "okres-rychnov-nad-kneznou",
+    "usti-nad-orlici": "okres-usti-nad-orlici",
 }
 
 DETAIL_HREF_RE = re.compile(r'href="(?:https://www\.bezrealitky\.com)?(/properties-flats-houses/(\d+)-[^"]+)"')

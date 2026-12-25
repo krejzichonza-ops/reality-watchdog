@@ -34,12 +34,15 @@ jobs:
         env:
           GMAIL_ADDRESS: ${{ secrets.GMAIL_ADDRESS }}
           GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          FULL_SWEEP: ${{ github.event_name == 'workflow_dispatch' && '1' || '0' }}
+          WEB_URL: https://krejzichonza-ops.github.io/reality-watchdog/
         run: python main.py
 
-      - name: Ulozeni aktualizovaneho seznamu videnych inzeratu
+      - name: Ulozeni dat a webu
         run: |
           git config user.name "reality-watchdog-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add data/seen.json
-          git diff --staged --quiet || git commit -m "Aktualizace seen.json [skip ci]"
+          git add data/listings.json docs/index.html
+          git diff --staged --quiet || git commit -m "Aktualizace dat a webu [skip ci]"
+          git pull --rebase origin main || true
           git push
