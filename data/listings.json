@@ -84,7 +84,7 @@
   "active": true,
   "area_m2": 62,
   "arv_level": "okres",
-  "arv_ppm": 94151,
+  "arv_ppm": 94326,
   "condition": "neuvedeno",
   "confidence": "střední",
   "cons": [
@@ -109,15 +109,15 @@
     7300000
    ]
   ],
-  "profit": -2651781,
+  "profit": -2641989,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 620000,
-  "sale_price": 5545494,
+  "sale_price": 5555801,
   "source": "bezrealitky.cz",
   "title": "Flat for sale Jana Hrubého, Pardubice - Trnová, Pardubický Region 2+kk 62 m² Equipped • Cella",
-  "tx_cost": 277275,
+  "tx_cost": 277790,
   "url": "https://www.bezrealitky.com/properties-flats-houses/1018738-nabidka-prodej-bytu-jana-hrubeho-pardubice"
  },
  "bezrealitky-1069489": {
@@ -206,7 +206,7 @@
   "active": true,
   "area_m2": 67,
   "arv_level": "okres",
-  "arv_ppm": 94151,
+  "arv_ppm": 94326,
   "condition": "neuvedeno",
   "confidence": "střední",
   "cons": [
@@ -231,15 +231,15 @@
     6499000
    ]
   ],
-  "profit": -1475924,
+  "profit": -1465343,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 670000,
-  "sale_price": 5992711,
+  "sale_price": 6003850,
   "source": "bezrealitky.cz",
   "title": "Flat for sale Jiránkova, Pardubice - Pardubice, Pardubický Region 3+kk 67 m² Equipped CZK 6,4",
-  "tx_cost": 299636,
+  "tx_cost": 300192,
   "url": "https://www.bezrealitky.com/properties-flats-houses/1085475-nabidka-prodej-bytu-jirankova-pardubice"
  },
  "bezrealitky-1085758": {
@@ -452,7 +452,7 @@
   "active": true,
   "area_m2": 57,
   "arv_level": "okres",
-  "arv_ppm": 94151,
+  "arv_ppm": 94326,
   "condition": "neuvedeno",
   "confidence": "střední",
   "cons": [
@@ -477,15 +477,15 @@
     5250000
    ]
   ],
-  "profit": -976637,
+  "profit": -967635,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 570000,
-  "sale_price": 5098277,
+  "sale_price": 5107753,
   "source": "bezrealitky.cz",
   "title": "Flat for sale Sluneční, Pardubice - Pardubice, Pardubický Region 3+1 57 m² Equipped • Lift • ",
-  "tx_cost": 254914,
+  "tx_cost": 255388,
   "url": "https://www.bezrealitky.com/properties-flats-houses/1092937-nabidka-prodej-bytu-slunecni-pardubice"
  },
  "bezrealitky-1092938": {
@@ -773,7 +773,7 @@
   "active": true,
   "area_m2": 40,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -797,16 +797,16 @@
     3780000
    ]
   ],
-  "profit": -774831,
+  "profit": -768550,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 400000,
-  "sale_price": 3584388,
+  "sale_price": 3591000,
   "source": "sreality.cz",
   "title": "Prodej bytu 1+1 40 m²",
   "town": "Pardubice",
-  "tx_cost": 179219,
+  "tx_cost": 179550,
   "url": "https://www.sreality.cz/detail/prodej/byt/1+1/pardubice-zelene-predmesti-nabrezi-zavodu-miru/101273676"
  },
  "sreality-1014784076": {
@@ -1187,7 +1187,7 @@
   "active": true,
   "area_m2": 81,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": "neuvedeno",
   "confidence": "vysoká",
   "cons": [
@@ -1221,7 +1221,7 @@
     4980000
    ]
   ],
-  "profit": 1105466,
+  "profit": 1118186,
   "pros": [
    "cena/m² o 35 % pod referencí",
    "čerstvý inzerát",
@@ -1231,11 +1231,11 @@
    "poloha v centru"
   ],
   "reno_cost": 810000,
-  "sale_price": 7258386,
+  "sale_price": 7271775,
   "source": "sreality.cz",
   "title": "Prodej bytu 3+1 81 m²",
   "town": "Pardubice",
-  "tx_cost": 362919,
+  "tx_cost": 363589,
   "url": "https://www.sreality.cz/detail/prodej/byt/3+1/pardubice-doubravice/1054494796"
  },
  "sreality-106373196": {
@@ -1281,7 +1281,7 @@
   "active": true,
   "area_m2": 73,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -1305,16 +1305,16 @@
     6490000
    ]
   ],
-  "profit": -1005567,
+  "profit": -994104,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 730000,
-  "sale_price": 6541508,
+  "sale_price": 6553575,
   "source": "sreality.cz",
   "title": "Prodej bytu 3+kk 73 m²",
   "town": "Pardubice",
-  "tx_cost": 327075,
+  "tx_cost": 327679,
   "url": "https://www.sreality.cz/detail/prodej/byt/3+kk/pardubice-zelene-predmesti-v-raji/1066291276"
  },
  "sreality-1067892812": {
@@ -1495,7 +1495,7 @@
   "active": true,
   "area_m2": 65,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -1519,16 +1519,16 @@
     7972000
    ]
   ],
-  "profit": -3088601,
+  "profit": -3078394,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 650000,
-  "sale_price": 5824630,
+  "sale_price": 5835375,
   "source": "sreality.cz",
   "title": "Prodej bytu 2+kk 65 m²",
   "town": "Pardubice",
-  "tx_cost": 291232,
+  "tx_cost": 291769,
   "url": "https://www.sreality.cz/detail/prodej/byt/2+kk/pardubice-bile-predmesti-strossova/1100877900"
  },
  "sreality-1112481868": {
@@ -2530,7 +2530,7 @@
   "active": true,
   "area_m2": 75,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -2554,24 +2554,24 @@
     6200000
    ]
   ],
-  "profit": -565309,
+  "profit": -553531,
   "pros": [
-   "cena/m² o 12 % pod referencí",
+   "cena/m² o 13 % pod referencí",
    "čerstvý inzerát"
   ],
   "reno_cost": 750000,
-  "sale_price": 6720728,
+  "sale_price": 6733125,
   "source": "sreality.cz",
   "title": "Prodej bytu 3+1 75 m²",
   "town": "Pardubice",
-  "tx_cost": 336036,
+  "tx_cost": 336656,
   "url": "https://www.sreality.cz/detail/prodej/byt/3+1/pardubice/117862476"
  },
  "sreality-1184387148": {
   "active": true,
   "area_m2": 62,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -2595,16 +2595,16 @@
     5900000
    ]
   ],
-  "profit": -1241989,
+  "profit": -1232252,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 620000,
-  "sale_price": 5555801,
+  "sale_price": 5566050,
   "source": "sreality.cz",
   "title": "Prodej bytu 3+1 62 m²",
   "town": "Pardubice",
-  "tx_cost": 277790,
+  "tx_cost": 278302,
   "url": "https://www.sreality.cz/detail/prodej/byt/3+1/pardubice-bile-predmesti-sezemicka/1184387148"
  },
  "sreality-1185312844": {
@@ -2703,7 +2703,7 @@
   "district": "hradec-kralove",
   "first_seen": "2026-12-25",
   "id": "sreality-1188634700",
-  "last_seen": "2026-12-29",
+  "last_seen": "2027-01-01",
   "location": "Hradec Králové",
   "location_key": "hradec-kralove",
   "missed": 0,
@@ -3027,7 +3027,7 @@
   "active": true,
   "area_m2": 36,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -3051,23 +3051,23 @@
     3499000
    ]
   ],
-  "profit": -794348,
+  "profit": -788695,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 360000,
-  "sale_price": 3225949,
+  "sale_price": 3231900,
   "source": "sreality.cz",
   "title": "Prodej bytu 1+kk 36 m²",
   "town": "Pardubice",
-  "tx_cost": 161297,
+  "tx_cost": 161595,
   "url": "https://www.sreality.cz/detail/prodej/byt/1+kk/pardubice-polabiny-lidicka/1216421964"
  },
  "sreality-1226666060": {
   "active": true,
   "area_m2": 56,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -3091,16 +3091,16 @@
     5870000
    ]
   ],
-  "profit": -1662764,
+  "profit": -1653970,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 560000,
-  "sale_price": 5018143,
+  "sale_price": 5027400,
   "source": "sreality.cz",
   "title": "Prodej bytu 2+kk 56 m²",
   "town": "Pardubice",
-  "tx_cost": 250907,
+  "tx_cost": 251370,
   "url": "https://www.sreality.cz/detail/prodej/byt/2+kk/pardubice-zelene-predmesti-palackeho-trida/1226666060"
  },
  "sreality-1229881420": {
@@ -3187,7 +3187,7 @@
   "active": true,
   "area_m2": 60,
   "arv_level": "okres",
-  "arv_ppm": 94151,
+  "arv_ppm": 94326,
   "condition": null,
   "confidence": "střední",
   "cons": [
@@ -3212,24 +3212,24 @@
     4390000
    ]
   ],
-  "profit": 108277,
+  "profit": 117753,
   "pros": [
    "cena/m² o 22 % pod referencí",
    "čerstvý inzerát"
   ],
   "reno_cost": 600000,
-  "sale_price": 5366607,
+  "sale_price": 5376582,
   "source": "sreality.cz",
   "title": "Prodej bytu 3+kk 60 m²",
   "town": "Holice",
-  "tx_cost": 268330,
+  "tx_cost": 268829,
   "url": "https://www.sreality.cz/detail/prodej/byt/3+kk/holice-holice-lohniskeho/1237213260"
  },
  "sreality-1237913676": {
   "active": true,
   "area_m2": 94,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -3254,17 +3254,17 @@
     6790000
    ]
   ],
-  "profit": 272146,
+  "profit": 286908,
   "pros": [
-   "cena/m² o 23 % pod referencí",
+   "cena/m² o 24 % pod referencí",
    "čerstvý inzerát"
   ],
   "reno_cost": 940000,
-  "sale_price": 8423312,
+  "sale_price": 8438850,
   "source": "sreality.cz",
   "title": "Prodej bytu 3+kk 94 m²",
   "town": "Pardubice",
-  "tx_cost": 421166,
+  "tx_cost": 421942,
   "url": "https://www.sreality.cz/detail/prodej/byt/3+kk/pardubice-zelene-predmesti-jana-palacha/1237913676"
  },
  "sreality-1240867660": {
@@ -3392,7 +3392,7 @@
   "active": true,
   "area_m2": 67,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -3416,16 +3416,16 @@
     8346000
    ]
   ],
-  "profit": -3312343,
+  "profit": -3301821,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 670000,
-  "sale_price": 6003850,
+  "sale_price": 6014925,
   "source": "sreality.cz",
   "title": "Prodej bytu 3+kk 67 m²",
   "town": "Pardubice",
-  "tx_cost": 300192,
+  "tx_cost": 300746,
   "url": "https://www.sreality.cz/detail/prodej/byt/3+kk/pardubice-bile-predmesti-strossova/1247502924"
  },
  "sreality-1250906188": {
@@ -3722,7 +3722,7 @@
   "active": true,
   "area_m2": 45,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -3746,16 +3746,16 @@
     4300000
    ]
   ],
-  "profit": -919185,
+  "profit": -912119,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 450000,
-  "sale_price": 4032436,
+  "sale_price": 4039875,
   "source": "sreality.cz",
   "title": "Prodej bytu 1+kk 45 m²",
   "town": "Pardubice",
-  "tx_cost": 201622,
+  "tx_cost": 201994,
   "url": "https://www.sreality.cz/detail/prodej/byt/1+kk/pardubice-zelene-predmesti-hronovicka/1276166220"
  },
  "sreality-1279983692": {
@@ -3891,7 +3891,7 @@
   "active": true,
   "area_m2": 58,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -3915,24 +3915,24 @@
     4800000
    ]
   ],
-  "profit": -442506,
+  "profit": -433398,
   "pros": [
    "cena/m² o 12 % pod referencí",
    "čerstvý inzerát"
   ],
   "reno_cost": 580000,
-  "sale_price": 5197363,
+  "sale_price": 5206950,
   "source": "sreality.cz",
   "title": "Prodej bytu 3+1 58 m²",
   "town": "Pardubice",
-  "tx_cost": 259868,
+  "tx_cost": 260348,
   "url": "https://www.sreality.cz/detail/prodej/byt/3+1/pardubice-bile-predmesti-na-drazce/12869708"
  },
  "sreality-1290887244": {
   "active": true,
   "area_m2": 70,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -3956,17 +3956,17 @@
     5690000
    ]
   ],
-  "profit": -430955,
+  "profit": -419962,
   "pros": [
    "cena/m² o 14 % pod referencí",
    "čerstvý inzerát"
   ],
   "reno_cost": 700000,
-  "sale_price": 6272679,
+  "sale_price": 6284250,
   "source": "sreality.cz",
   "title": "Prodej bytu 3+1 70 m²",
   "town": "Pardubice",
-  "tx_cost": 313634,
+  "tx_cost": 314212,
   "url": "https://www.sreality.cz/detail/prodej/byt/3+1/pardubice-cihelna-kuneticka/1290887244"
  },
  "sreality-1294032972": {
@@ -4878,7 +4878,7 @@
   "active": true,
   "area_m2": 71,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -4902,24 +4902,24 @@
     5749000
    ]
   ],
-  "profit": -414826,
+  "profit": -403676,
   "pros": [
    "cena/m² o 14 % pod referencí",
    "čerstvý inzerát"
   ],
   "reno_cost": 710000,
-  "sale_price": 6362289,
+  "sale_price": 6374025,
   "source": "sreality.cz",
   "title": "Prodej bytu 4+1 71 m²",
   "town": "Pardubice",
-  "tx_cost": 318114,
+  "tx_cost": 318701,
   "url": "https://www.sreality.cz/detail/prodej/byt/4+1/pardubice-polabiny-nova/135667788"
  },
  "sreality-1359675468": {
   "active": true,
   "area_m2": 73,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -4943,16 +4943,16 @@
     6850000
    ]
   ],
-  "profit": -1365567,
+  "profit": -1354104,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 730000,
-  "sale_price": 6541508,
+  "sale_price": 6553575,
   "source": "sreality.cz",
   "title": "Prodej bytu 3+kk 73 m²",
   "town": "Pardubice",
-  "tx_cost": 327075,
+  "tx_cost": 327679,
   "url": "https://www.sreality.cz/detail/prodej/byt/3+kk/pardubice-svitkov-dubova/1359675468"
  },
  "sreality-1367171148": {
@@ -5037,7 +5037,7 @@
   "active": true,
   "area_m2": 73,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -5061,16 +5061,16 @@
     9030000
    ]
   ],
-  "profit": -3545567,
+  "profit": -3534104,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 730000,
-  "sale_price": 6541508,
+  "sale_price": 6553575,
   "source": "sreality.cz",
   "title": "Prodej bytu 3+kk 73 m²",
   "town": "Pardubice",
-  "tx_cost": 327075,
+  "tx_cost": 327679,
   "url": "https://www.sreality.cz/detail/prodej/byt/3+kk/pardubice-zelene-predmesti-na-spravedlnosti/1373179980"
  },
  "sreality-1379815500": {
@@ -5706,7 +5706,7 @@
   "active": true,
   "area_m2": 84,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": "neuvedeno",
   "confidence": "vysoká",
   "cons": [
@@ -5738,9 +5738,9 @@
     5590000
    ]
   ],
-  "profit": 720854,
+  "profit": 734045,
   "pros": [
-   "cena/m² o 29 % pod referencí",
+   "cena/m² o 30 % pod referencí",
    "čerstvý inzerát",
    "balkon",
    "sklep",
@@ -5749,11 +5749,11 @@
    "poloha v centru"
   ],
   "reno_cost": 840000,
-  "sale_price": 7527215,
+  "sale_price": 7541100,
   "source": "sreality.cz",
   "title": "Prodej bytu 2+kk 84 m²",
   "town": "Pardubice",
-  "tx_cost": 376361,
+  "tx_cost": 377055,
   "url": "https://www.sreality.cz/detail/prodej/byt/2+kk/pardubice-zelene-predmesti-jana-palacha/1418997836"
  },
  "sreality-1426813004": {
@@ -6009,7 +6009,7 @@
   "active": true,
   "area_m2": 99,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -6034,16 +6034,16 @@
     9200000
    ]
   ],
-  "profit": -1762208,
+  "profit": -1746661,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 990000,
-  "sale_price": 8871360,
+  "sale_price": 8887725,
   "source": "sreality.cz",
   "title": "Prodej bytu 3+1 99 m²",
   "town": "Pardubice",
-  "tx_cost": 443568,
+  "tx_cost": 444386,
   "url": "https://www.sreality.cz/detail/prodej/byt/3+1/pardubice-bile-predmesti-bulharska/1454519116"
  },
  "sreality-1456099404": {
@@ -6090,7 +6090,7 @@
   "active": true,
   "area_m2": 60,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -6114,23 +6114,24 @@
     5100000
    ]
   ],
-  "profit": -592247,
+  "profit": -582825,
   "pros": [
+   "cena/m² o 10 % pod referencí",
    "čerstvý inzerát"
   ],
   "reno_cost": 600000,
-  "sale_price": 5376582,
+  "sale_price": 5386500,
   "source": "sreality.cz",
   "title": "Prodej bytu 3+1 60 m²",
   "town": "Pardubice",
-  "tx_cost": 268829,
+  "tx_cost": 269325,
   "url": "https://www.sreality.cz/detail/prodej/byt/3+1/pardubice-polabiny-chemiku/1460609100"
  },
  "sreality-1464758348": {
   "active": true,
   "area_m2": 75,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -6154,23 +6155,23 @@
     6999000
    ]
   ],
-  "profit": -1364309,
+  "profit": -1352531,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 750000,
-  "sale_price": 6720728,
+  "sale_price": 6733125,
   "source": "sreality.cz",
   "title": "Prodej bytu 3+1 75 m²",
   "town": "Pardubice",
-  "tx_cost": 336036,
+  "tx_cost": 336656,
   "url": "https://www.sreality.cz/detail/prodej/byt/3+1/pardubice-zelene-predmesti-k-blahobytu/1464758348"
  },
  "sreality-1465921612": {
   "active": true,
   "area_m2": 65,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": "neuvedeno",
   "confidence": "vysoká",
   "cons": [
@@ -6202,7 +6203,7 @@
     4090000
    ]
   ],
-  "profit": 793399,
+  "profit": 803606,
   "pros": [
    "cena/m² o 33 % pod referencí",
    "čerstvý inzerát",
@@ -6210,11 +6211,11 @@
    "poloha v centru"
   ],
   "reno_cost": 650000,
-  "sale_price": 5824630,
+  "sale_price": 5835375,
   "source": "sreality.cz",
   "title": "Prodej bytu 4+kk 65 m²",
   "town": "Pardubice",
-  "tx_cost": 291232,
+  "tx_cost": 291769,
   "url": "https://www.sreality.cz/detail/prodej/byt/4+kk/pardubice-zelene-predmesti-havlickova/1465921612"
  },
  "sreality-1468235852": {
@@ -6634,7 +6635,7 @@
   "active": true,
   "area_m2": 34,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -6658,16 +6659,16 @@
     4199000
    ]
   ],
-  "profit": -1644607,
+  "profit": -1639268,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 340000,
-  "sale_price": 3046730,
+  "sale_price": 3052350,
   "source": "sreality.cz",
   "title": "Prodej bytu 1+kk 34 m²",
   "town": "Pardubice",
-  "tx_cost": 152336,
+  "tx_cost": 152618,
   "url": "https://www.sreality.cz/detail/prodej/byt/1+kk/pardubice-ohrazenice-trnovska/149381196"
  },
  "sreality-1497309260": {
@@ -6875,7 +6876,7 @@
   "active": true,
   "area_m2": 51,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -6899,23 +6900,23 @@
     6308000
    ]
   ],
-  "profit": -2476410,
+  "profit": -2468401,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 510000,
-  "sale_price": 4570095,
+  "sale_price": 4578525,
   "source": "sreality.cz",
   "title": "Prodej bytu 2+kk 51 m²",
   "town": "Pardubice",
-  "tx_cost": 228505,
+  "tx_cost": 228926,
   "url": "https://www.sreality.cz/detail/prodej/byt/2+kk/pardubice-bile-predmesti-strossova/1508565836"
  },
  "sreality-1512858444": {
   "active": true,
   "area_m2": 118,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -6940,16 +6941,16 @@
     12055565
    ]
   ],
-  "profit": -3190318,
+  "profit": -3171788,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 1180000,
-  "sale_price": 10573945,
+  "sale_price": 10593450,
   "source": "sreality.cz",
   "title": "Prodej bytu 4+kk 118 m²",
   "town": "Pardubice",
-  "tx_cost": 528697,
+  "tx_cost": 529672,
   "url": "https://www.sreality.cz/detail/prodej/byt/4+kk/pardubice-ohrazenice-u-sportovni-skoly/1512858444"
  },
  "sreality-1517404236": {
@@ -7199,7 +7200,7 @@
   "active": true,
   "area_m2": 86,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -7223,16 +7224,16 @@
     7960000
    ]
   ],
-  "profit": -1498888,
+  "profit": -1485382,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 860000,
-  "sale_price": 7706434,
+  "sale_price": 7720650,
   "source": "sreality.cz",
   "title": "Prodej bytu 3+kk 86 m²",
   "town": "Pardubice",
-  "tx_cost": 385322,
+  "tx_cost": 386032,
   "url": "https://www.sreality.cz/detail/prodej/byt/3+kk/pardubice-polabiny-labsky-palouk/1546842956"
  },
  "sreality-154685516": {
@@ -7492,7 +7493,7 @@
   "active": true,
   "area_m2": 41,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -7516,16 +7517,16 @@
     3990000
    ]
   ],
-  "profit": -909702,
+  "profit": -903264,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 410000,
-  "sale_price": 3673998,
+  "sale_price": 3680775,
   "source": "sreality.cz",
   "title": "Prodej bytu 1+1 41 m²",
   "town": "Pardubice",
-  "tx_cost": 183700,
+  "tx_cost": 184039,
   "url": "https://www.sreality.cz/detail/prodej/byt/1+1/pardubice-zelene-predmesti-lexova/1590718540"
  },
  "sreality-1591148620": {
@@ -7572,7 +7573,7 @@
   "active": true,
   "area_m2": 63,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -7596,17 +7597,17 @@
     4663350
    ]
   ],
-  "profit": 69791,
+  "profit": 79684,
   "pros": [
    "cena/m² o 22 % pod referencí",
    "čerstvý inzerát"
   ],
   "reno_cost": 630000,
-  "sale_price": 5645411,
+  "sale_price": 5655825,
   "source": "sreality.cz",
   "title": "Prodej bytu 3+1 63 m²",
   "town": "Pardubice",
-  "tx_cost": 282271,
+  "tx_cost": 282791,
   "url": "https://www.sreality.cz/detail/prodej/byt/3+1/pardubice-polabiny-prodlouzena/1591963724"
  },
  "sreality-1593127756": {
@@ -7905,7 +7906,7 @@
   "active": true,
   "area_m2": 59,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -7929,17 +7930,17 @@
     4297000
    ]
   ],
-  "profit": 135624,
+  "profit": 144889,
   "pros": [
    "cena/m² o 23 % pod referencí",
    "čerstvý inzerát"
   ],
   "reno_cost": 590000,
-  "sale_price": 5286972,
+  "sale_price": 5296725,
   "source": "sreality.cz",
   "title": "Prodej bytu 3+1 59 m²",
   "town": "Pardubice",
-  "tx_cost": 264349,
+  "tx_cost": 264836,
   "url": "https://www.sreality.cz/detail/prodej/byt/3+1/pardubice-polabiny-mladych/1605443660"
  },
  "sreality-1622954060": {
@@ -8323,7 +8324,7 @@
   "active": true,
   "area_m2": 72,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -8347,16 +8348,16 @@
     7142000
    ]
   ],
-  "profit": -1732697,
+  "profit": -1721390,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 720000,
-  "sale_price": 6451898,
+  "sale_price": 6463800,
   "source": "sreality.cz",
   "title": "Prodej bytu 3+kk 72 m²",
   "town": "Pardubice",
-  "tx_cost": 322595,
+  "tx_cost": 323190,
   "url": "https://www.sreality.cz/detail/prodej/byt/3+kk/pardubice-trnova-jozefa-gabcika/1640112204"
  },
  "sreality-1650552908": {
@@ -8482,7 +8483,7 @@
   "active": true,
   "area_m2": 57,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -8506,16 +8507,16 @@
     5890000
    ]
   ],
-  "profit": -1607635,
+  "profit": -1598684,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 570000,
-  "sale_price": 5107753,
+  "sale_price": 5117175,
   "source": "sreality.cz",
   "title": "Prodej bytu 3+kk 57 m²",
   "town": "Pardubice",
-  "tx_cost": 255388,
+  "tx_cost": 255859,
   "url": "https://www.sreality.cz/detail/prodej/byt/3+kk/pardubice-polabiny-okrajova/1659166796"
  },
  "sreality-1660317772": {
@@ -8562,7 +8563,7 @@
   "active": true,
   "area_m2": 64,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -8586,16 +8587,16 @@
     7890000
    ]
   ],
-  "profit": -3081730,
+  "profit": -3071680,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 640000,
-  "sale_price": 5735021,
+  "sale_price": 5745600,
   "source": "sreality.cz",
   "title": "Prodej bytu 3+kk 64 m²",
   "town": "Pardubice",
-  "tx_cost": 286751,
+  "tx_cost": 287280,
   "url": "https://www.sreality.cz/detail/prodej/byt/3+kk/pardubice-bile-predmesti-strossova/1660609356"
  },
  "sreality-166789196": {
@@ -8643,7 +8644,7 @@
   "active": true,
   "area_m2": 51,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -8667,23 +8668,23 @@
     5671845
    ]
   ],
-  "profit": -1840255,
+  "profit": -1832246,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 510000,
-  "sale_price": 4570095,
+  "sale_price": 4578525,
   "source": "sreality.cz",
   "title": "Prodej bytu 2+kk 51 m²",
   "town": "Pardubice",
-  "tx_cost": 228505,
+  "tx_cost": 228926,
   "url": "https://www.sreality.cz/detail/prodej/byt/2+kk/pardubice-ohrazenice-u-sportovni-skoly/1677332556"
  },
  "sreality-1677856844": {
   "active": true,
   "area_m2": 30,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -8707,23 +8708,23 @@
     3600000
    ]
   ],
-  "profit": -1346124,
+  "profit": -1341412,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 300000,
-  "sale_price": 2688291,
+  "sale_price": 2693250,
   "source": "sreality.cz",
   "title": "Prodej bytu 1+kk 30 m²",
   "town": "Pardubice",
-  "tx_cost": 134415,
+  "tx_cost": 134662,
   "url": "https://www.sreality.cz/detail/prodej/byt/1+kk/pardubice-polabiny-kpt-bartose/1677856844"
  },
  "sreality-1683349580": {
   "active": true,
   "area_m2": 41,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -8747,16 +8748,16 @@
     3990000
    ]
   ],
-  "profit": -909702,
+  "profit": -903264,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 410000,
-  "sale_price": 3673998,
+  "sale_price": 3680775,
   "source": "sreality.cz",
   "title": "Prodej bytu 1+1 41 m²",
   "town": "Pardubice",
-  "tx_cost": 183700,
+  "tx_cost": 184039,
   "url": "https://www.sreality.cz/detail/prodej/byt/1+1/pardubice-studanka-bartonova/1683349580"
  },
  "sreality-1683710028": {
@@ -9162,7 +9163,7 @@
   "active": true,
   "area_m2": 58,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -9185,16 +9186,16 @@
     5797000
    ]
   ],
-  "profit": -1439506,
+  "profit": -1430398,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 580000,
-  "sale_price": 5197363,
+  "sale_price": 5206950,
   "source": "sreality.cz",
   "title": "Prodej bytu 3+kk 58 m²",
   "town": "Pardubice",
-  "tx_cost": 259868,
+  "tx_cost": 260348,
   "url": "https://www.sreality.cz/detail/prodej/byt/3+kk/pardubice-zelene-predmesti-nabrezi-zavodu-miru/1722568780"
  },
  "sreality-1723949132": {
@@ -9292,7 +9293,7 @@
   "district": "brno",
   "first_seen": "2026-12-25",
   "id": "sreality-1729228876",
-  "last_seen": "2026-12-29",
+  "last_seen": "2027-01-01",
   "location": "Řečkovice, Brno",
   "location_key": "brno",
   "missed": 0,
@@ -9362,7 +9363,7 @@
   "active": true,
   "area_m2": 57,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -9385,16 +9386,16 @@
     5350000
    ]
   ],
-  "profit": -1067635,
+  "profit": -1058684,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 570000,
-  "sale_price": 5107753,
+  "sale_price": 5117175,
   "source": "sreality.cz",
   "title": "Prodej bytu 3+1 57 m²",
   "town": "Pardubice",
-  "tx_cost": 255388,
+  "tx_cost": 255859,
   "url": "https://www.sreality.cz/detail/prodej/byt/3+1/pardubice-polabiny-ohrazenicka/1732100172"
  },
  "sreality-1738158156": {
@@ -9572,7 +9573,7 @@
   "district": "brno",
   "first_seen": "2026-12-26",
   "id": "sreality-175448140",
-  "last_seen": "2026-12-29",
+  "last_seen": "2027-01-01",
   "location": "Černá Pole, Brno",
   "location_key": "brno",
   "missed": 0,
@@ -9721,7 +9722,7 @@
   "active": true,
   "area_m2": 32,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -9745,16 +9746,16 @@
     3470000
    ]
   ],
-  "profit": -1065865,
+  "profit": -1060840,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 320000,
-  "sale_price": 2867510,
+  "sale_price": 2872800,
   "source": "sreality.cz",
   "title": "Prodej bytu 1+1 32 m²",
   "town": "Pardubice",
-  "tx_cost": 143376,
+  "tx_cost": 143640,
   "url": "https://www.sreality.cz/detail/prodej/byt/1+1/pardubice-bile-predmesti-na-okrouhliku/176054348"
  },
  "sreality-1765306444": {
@@ -11237,7 +11238,7 @@
   "district": "brno",
   "first_seen": "2026-12-25",
   "id": "sreality-191180876",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "location": "Černá Pole, Brno",
   "location_key": "brno",
   "missed": 0,
@@ -11435,7 +11436,7 @@
   "active": true,
   "area_m2": 72,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -11459,17 +11460,17 @@
     4990000
    ]
   ],
-  "profit": 419303,
+  "profit": 430610,
   "pros": [
    "cena/m² o 27 % pod referencí",
    "čerstvý inzerát"
   ],
   "reno_cost": 720000,
-  "sale_price": 6451898,
+  "sale_price": 6463800,
   "source": "sreality.cz",
   "title": "Prodej bytu 3+1 72 m²",
   "town": "Pardubice",
-  "tx_cost": 322595,
+  "tx_cost": 323190,
   "url": "https://www.sreality.cz/detail/prodej/byt/3+1/pardubice-studanka-rumunska/1929764940"
  },
  "sreality-1930293324": {
@@ -11934,7 +11935,7 @@
   "active": true,
   "area_m2": 68,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -11958,23 +11959,23 @@
     5800000
    ]
   ],
-  "profit": -691213,
+  "profit": -680535,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 680000,
-  "sale_price": 6093460,
+  "sale_price": 6104700,
   "source": "sreality.cz",
   "title": "Prodej bytu 3+1 68 m²",
   "town": "Pardubice",
-  "tx_cost": 304673,
+  "tx_cost": 305235,
   "url": "https://www.sreality.cz/detail/prodej/byt/3+1/pardubice-zelene-predmesti-na-hradku/1965318220"
  },
  "sreality-1968074828": {
   "active": true,
   "area_m2": 75,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -11998,16 +11999,16 @@
     7790000
    ]
   ],
-  "profit": -2155309,
+  "profit": -2143531,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 750000,
-  "sale_price": 6720728,
+  "sale_price": 6733125,
   "source": "sreality.cz",
   "title": "Prodej bytu 3+1 75 m²",
   "town": "Pardubice",
-  "tx_cost": 336036,
+  "tx_cost": 336656,
   "url": "https://www.sreality.cz/detail/prodej/byt/3+1/pardubice-zelene-predmesti-k-blahobytu/1968074828"
  },
  "sreality-1968922700": {
@@ -12504,7 +12505,7 @@
   "active": true,
   "area_m2": 55,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -12528,16 +12529,16 @@
     8700000
    ]
   ],
-  "profit": -4567893,
+  "profit": -4559256,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 550000,
-  "sale_price": 4928534,
+  "sale_price": 4937625,
   "source": "sreality.cz",
   "title": "Prodej bytu atypický 55 m²",
   "town": "Pardubice",
-  "tx_cost": 246427,
+  "tx_cost": 246881,
   "url": "https://www.sreality.cz/detail/prodej/byt/Atypický/pardubice-pardubicky-vychodni/201023564"
  },
  "sreality-2011574348": {
@@ -12693,7 +12694,7 @@
   "active": true,
   "area_m2": 64,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -12717,24 +12718,24 @@
     4900000
    ]
   ],
-  "profit": -91730,
+  "profit": -81680,
   "pros": [
    "cena/m² o 19 % pod referencí",
    "čerstvý inzerát"
   ],
   "reno_cost": 640000,
-  "sale_price": 5735021,
+  "sale_price": 5745600,
   "source": "sreality.cz",
   "title": "Prodej bytu 3+kk 64 m²",
   "town": "Pardubice",
-  "tx_cost": 286751,
+  "tx_cost": 287280,
   "url": "https://www.sreality.cz/detail/prodej/byt/3+kk/pardubice-ohrazenice-arbesova/2017472588"
  },
  "sreality-2017800268": {
   "active": true,
   "area_m2": 69,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -12758,17 +12759,17 @@
     4990000
    ]
   ],
-  "profit": 193916,
+  "profit": 204751,
   "pros": [
    "cena/m² o 23 % pod referencí",
    "čerstvý inzerát"
   ],
   "reno_cost": 690000,
-  "sale_price": 6183069,
+  "sale_price": 6194475,
   "source": "sreality.cz",
   "title": "Prodej bytu 2+1 69 m²",
   "town": "Pardubice",
-  "tx_cost": 309153,
+  "tx_cost": 309724,
   "url": "https://www.sreality.cz/detail/prodej/byt/2+1/pardubice-zelene-predmesti-sokolovska/2017800268"
  },
  "sreality-2019848268": {
@@ -12937,7 +12938,7 @@
   "active": true,
   "area_m2": 145,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -12962,16 +12963,16 @@
     14590000
    ]
   ],
-  "profit": -3696264,
+  "profit": -3673494,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 1450000,
-  "sale_price": 12993406,
+  "sale_price": 13017375,
   "source": "sreality.cz",
   "title": "Prodej bytu 4+kk 145 m²",
   "town": "Pardubice",
-  "tx_cost": 649670,
+  "tx_cost": 650869,
   "url": "https://www.sreality.cz/detail/prodej/byt/4+kk/pardubice-bile-predmesti-husova/2033999948"
  },
  "sreality-2041332556": {
@@ -13018,7 +13019,7 @@
   "active": true,
   "area_m2": 57,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -13042,16 +13043,16 @@
     5200000
    ]
   ],
-  "profit": -917635,
+  "profit": -908684,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 570000,
-  "sale_price": 5107753,
+  "sale_price": 5117175,
   "source": "sreality.cz",
   "title": "Prodej bytu 3+1 57 m²",
   "town": "Pardubice",
-  "tx_cost": 255388,
+  "tx_cost": 255859,
   "url": "https://www.sreality.cz/detail/prodej/byt/3+1/pardubice-polabiny-kosmonautu/204369996"
  },
  "sreality-2044481612": {
@@ -13137,7 +13138,7 @@
   "active": true,
   "area_m2": 40,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -13161,16 +13162,16 @@
     4800000
    ]
   ],
-  "profit": -1794831,
+  "profit": -1788550,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 400000,
-  "sale_price": 3584388,
+  "sale_price": 3591000,
   "source": "sreality.cz",
   "title": "Prodej bytu 2+kk 40 m²",
   "town": "Pardubice",
-  "tx_cost": 179219,
+  "tx_cost": 179550,
   "url": "https://www.sreality.cz/detail/prodej/byt/2+kk/pardubice-zelene-predmesti-drazkovicka/2053967948"
  },
  "sreality-2058207308": {
@@ -13217,7 +13218,7 @@
   "active": true,
   "area_m2": 73,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -13241,17 +13242,17 @@
     5800000
    ]
   ],
-  "profit": -315567,
+  "profit": -304104,
   "pros": [
    "cena/m² o 16 % pod referencí",
    "čerstvý inzerát"
   ],
   "reno_cost": 730000,
-  "sale_price": 6541508,
+  "sale_price": 6553575,
   "source": "sreality.cz",
   "title": "Prodej bytu 3+1 73 m²",
   "town": "Pardubice",
-  "tx_cost": 327075,
+  "tx_cost": 327679,
   "url": "https://www.sreality.cz/detail/prodej/byt/3+1/pardubice-zelene-predmesti-karla-iv/2065195084"
  },
  "sreality-2067030092": {
@@ -13623,7 +13624,7 @@
   "active": true,
   "area_m2": 69,
   "arv_level": "okres",
-  "arv_ppm": 67296,
+  "arv_ppm": 67303,
   "condition": null,
   "confidence": "střední",
   "cons": [
@@ -13648,16 +13649,16 @@
     4690000
    ]
   ],
-  "profit": -1189310,
+  "profit": -1188874,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 690000,
-  "sale_price": 4411253,
+  "sale_price": 4411712,
   "source": "sreality.cz",
   "title": "Prodej bytu 3+1 69 m²",
   "town": "Dobruška",
-  "tx_cost": 220563,
+  "tx_cost": 220586,
   "url": "https://www.sreality.cz/detail/prodej/byt/3+1/dobruska-dobruska-druzstevni/2110476364"
  },
  "sreality-2110611532": {
@@ -14088,7 +14089,7 @@
   "active": true,
   "area_m2": 27,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -14112,16 +14113,16 @@
     3150000
    ]
   ],
-  "profit": -1121511,
+  "profit": -1117271,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 270000,
-  "sale_price": 2419462,
+  "sale_price": 2423925,
   "source": "sreality.cz",
   "title": "Prodej bytu 1+kk 27 m²",
   "town": "Pardubice",
-  "tx_cost": 120973,
+  "tx_cost": 121196,
   "url": "https://www.sreality.cz/detail/prodej/byt/1+kk/pardubice-polabiny-prodlouzena/2147049548"
  },
  "sreality-2148368460": {
@@ -14138,7 +14139,7 @@
   "district": "brno",
   "first_seen": "2026-12-26",
   "id": "sreality-2148368460",
-  "last_seen": "2026-12-29",
+  "last_seen": "2027-01-01",
   "location": "Černá Pole, Brno",
   "location_key": "brno",
   "missed": 0,
@@ -14168,7 +14169,7 @@
   "active": true,
   "area_m2": 85,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -14192,17 +14193,17 @@
     6500000
    ]
   ],
-  "profit": -114017,
+  "profit": -100669,
   "pros": [
    "cena/m² o 19 % pod referencí",
    "čerstvý inzerát"
   ],
   "reno_cost": 850000,
-  "sale_price": 7616824,
+  "sale_price": 7630875,
   "source": "sreality.cz",
   "title": "Prodej bytu 2+1 85 m²",
   "town": "Pardubice",
-  "tx_cost": 380841,
+  "tx_cost": 381544,
   "url": "https://www.sreality.cz/detail/prodej/byt/2+1/pardubice-studanka-erno-kostala/2150703180"
  },
  "sreality-2155630668": {
@@ -14450,7 +14451,7 @@
   "active": true,
   "area_m2": 58,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -14474,23 +14475,23 @@
     6490000
    ]
   ],
-  "profit": -2132506,
+  "profit": -2123398,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 580000,
-  "sale_price": 5197363,
+  "sale_price": 5206950,
   "source": "sreality.cz",
   "title": "Prodej bytu 2+kk 58 m²",
   "town": "Pardubice",
-  "tx_cost": 259868,
+  "tx_cost": 260348,
   "url": "https://www.sreality.cz/detail/prodej/byt/2+kk/pardubice-zelene-predmesti-pod-vinici/2163695692"
  },
  "sreality-216883276": {
   "active": true,
   "area_m2": 89,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -14514,16 +14515,16 @@
     13490000
    ]
   ],
-  "profit": -6803500,
+  "profit": -6789524,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 890000,
-  "sale_price": 7975263,
+  "sale_price": 7989975,
   "source": "sreality.cz",
   "title": "Prodej bytu 3+kk 89 m²",
   "town": "Pardubice",
-  "tx_cost": 398763,
+  "tx_cost": 399499,
   "url": "https://www.sreality.cz/detail/prodej/byt/3+kk/pardubice-zelene-predmesti-smilova/216883276"
  },
  "sreality-2175492172": {
@@ -14848,7 +14849,7 @@
   "active": true,
   "area_m2": 59,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -14872,16 +14873,16 @@
     6555626
    ]
   ],
-  "profit": -2123002,
+  "profit": -2113737,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 590000,
-  "sale_price": 5286972,
+  "sale_price": 5296725,
   "source": "sreality.cz",
   "title": "Prodej bytu 2+kk 59 m²",
   "town": "Pardubice",
-  "tx_cost": 264349,
+  "tx_cost": 264836,
   "url": "https://www.sreality.cz/detail/prodej/byt/2+kk/pardubice-ohrazenice-u-sportovni-skoly/2201231436"
  },
  "sreality-2209939532": {
@@ -15048,7 +15049,7 @@
   "active": true,
   "area_m2": 78,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -15071,17 +15072,17 @@
     6390000
    ]
   ],
-  "profit": -529921,
+  "profit": -517672,
   "pros": [
    "cena/m² o 13 % pod referencí",
    "čerstvý inzerát"
   ],
   "reno_cost": 780000,
-  "sale_price": 6989557,
+  "sale_price": 7002450,
   "source": "sreality.cz",
   "title": "Prodej bytu 3+1 78 m²",
   "town": "Pardubice",
-  "tx_cost": 349478,
+  "tx_cost": 350122,
   "url": "https://www.sreality.cz/detail/prodej/byt/3+1/pardubice-cerna-za-bory-na-vsi/2230276172"
  },
  "sreality-2230661964": {
@@ -15462,7 +15463,7 @@
   "district": "brno",
   "first_seen": "2026-12-25",
   "id": "sreality-224944204",
-  "last_seen": "2026-12-29",
+  "last_seen": "2027-01-01",
   "location": "Horní Heršpice, Brno",
   "location_key": "brno",
   "missed": 0,
@@ -15823,7 +15824,7 @@
   "active": true,
   "area_m2": 145,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -15848,17 +15849,17 @@
     11628528
    ]
   ],
-  "profit": -734792,
+  "profit": -712022,
   "pros": [
    "cena/m² o 15 % pod referencí",
    "čerstvý inzerát"
   ],
   "reno_cost": 1450000,
-  "sale_price": 12993406,
+  "sale_price": 13017375,
   "source": "sreality.cz",
   "title": "Prodej bytu 4+kk 145 m²",
   "town": "Pardubice",
-  "tx_cost": 649670,
+  "tx_cost": 650869,
   "url": "https://www.sreality.cz/detail/prodej/byt/4+kk/pardubice-ohrazenice-u-sportovni-skoly/2275750476"
  },
  "sreality-2280792140": {
@@ -16114,7 +16115,7 @@
   "active": true,
   "area_m2": 73,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -16138,16 +16139,16 @@
     8090000
    ]
   ],
-  "profit": -2605567,
+  "profit": -2594104,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 730000,
-  "sale_price": 6541508,
+  "sale_price": 6553575,
   "source": "sreality.cz",
   "title": "Prodej bytu 3+kk 73 m²",
   "town": "Pardubice",
-  "tx_cost": 327075,
+  "tx_cost": 327679,
   "url": "https://www.sreality.cz/detail/prodej/byt/3+kk/pardubice-zelene-predmesti-rokycanova/2315591756"
  },
  "sreality-2316853324": {
@@ -16194,7 +16195,7 @@
   "active": true,
   "area_m2": 60,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -16218,16 +16219,16 @@
     5890000
    ]
   ],
-  "profit": -1382247,
+  "profit": -1372825,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 600000,
-  "sale_price": 5376582,
+  "sale_price": 5386500,
   "source": "sreality.cz",
   "title": "Prodej bytu 2+1 60 m²",
   "town": "Pardubice",
-  "tx_cost": 268829,
+  "tx_cost": 269325,
   "url": "https://www.sreality.cz/detail/prodej/byt/2+1/pardubice-zelene-predmesti/2319229004"
  },
  "sreality-2322165836": {
@@ -16284,7 +16285,7 @@
   "district": "hradec-kralove",
   "first_seen": "2026-12-25",
   "id": "sreality-2326728780",
-  "last_seen": "2026-12-29",
+  "last_seen": "2027-01-01",
   "location": "Moravské Předměstí, Hradec Králové",
   "location_key": "hradec-kralove",
   "missed": 0,
@@ -16395,7 +16396,7 @@
   "active": true,
   "area_m2": 57,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -16419,16 +16420,16 @@
     4990000
    ]
   ],
-  "profit": -707635,
+  "profit": -698684,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 570000,
-  "sale_price": 5107753,
+  "sale_price": 5117175,
   "source": "sreality.cz",
   "title": "Prodej bytu 3+1 57 m²",
   "town": "Pardubice",
-  "tx_cost": 255388,
+  "tx_cost": 255859,
   "url": "https://www.sreality.cz/detail/prodej/byt/3+1/pardubice-studanka-lidmily-male/2335396684"
  },
  "sreality-233791564": {
@@ -17008,7 +17009,7 @@
   "active": true,
   "area_m2": 90,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": "neuvedeno",
   "confidence": "vysoká",
   "cons": [
@@ -17038,7 +17039,7 @@
     5590000
    ]
   ],
-  "profit": 1171629,
+  "profit": 1185762,
   "pros": [
    "cena/m² o 34 % pod referencí",
    "čerstvý inzerát",
@@ -17047,18 +17048,18 @@
    "poloha v centru"
   ],
   "reno_cost": 900000,
-  "sale_price": 8064873,
+  "sale_price": 8079750,
   "source": "sreality.cz",
   "title": "Prodej bytu 2+kk 90 m²",
   "town": "Pardubice",
-  "tx_cost": 403244,
+  "tx_cost": 403988,
   "url": "https://www.sreality.cz/detail/prodej/byt/2+kk/pardubice-zelene-predmesti-stankova/2393940812"
  },
  "sreality-2398892108": {
   "active": true,
   "area_m2": 92,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -17083,17 +17084,17 @@
     7200000
    ]
   ],
-  "profit": -288112,
+  "profit": -273665,
   "pros": [
    "cena/m² o 17 % pod referencí",
    "čerstvý inzerát"
   ],
   "reno_cost": 920000,
-  "sale_price": 8244092,
+  "sale_price": 8259300,
   "source": "sreality.cz",
   "title": "Prodej bytu 5+1 92 m²",
   "town": "Pardubice",
-  "tx_cost": 412205,
+  "tx_cost": 412965,
   "url": "https://www.sreality.cz/detail/prodej/byt/5+1/pardubice-zelene-predmesti-arnosta-z-pardubic/2398892108"
  },
  "sreality-2401173580": {
@@ -17263,7 +17264,7 @@
   "active": true,
   "area_m2": 33,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -17287,23 +17288,23 @@
     4593000
    ]
   ],
-  "profit": -2113736,
+  "profit": -2108554,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 330000,
-  "sale_price": 2957120,
+  "sale_price": 2962575,
   "source": "sreality.cz",
   "title": "Prodej bytu 1+kk 33 m²",
   "town": "Pardubice",
-  "tx_cost": 147856,
+  "tx_cost": 148129,
   "url": "https://www.sreality.cz/detail/prodej/byt/1+kk/pardubice-zelene-predmesti-na-spravedlnosti/2412318796"
  },
  "sreality-2417737804": {
   "active": true,
   "area_m2": 82,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -17327,17 +17328,17 @@
     6490000
    ]
   ],
-  "profit": -329404,
+  "profit": -316528,
   "pros": [
    "cena/m² o 16 % pod referencí",
    "čerstvý inzerát"
   ],
   "reno_cost": 820000,
-  "sale_price": 7347995,
+  "sale_price": 7361550,
   "source": "sreality.cz",
   "title": "Prodej bytu 4+1 82 m²",
   "town": "Pardubice",
-  "tx_cost": 367400,
+  "tx_cost": 368078,
   "url": "https://www.sreality.cz/detail/prodej/byt/4+1/pardubice-zelene-predmesti-benesovo-namesti/2417737804"
  },
  "sreality-242626636": {
@@ -17512,7 +17513,7 @@
   "active": true,
   "area_m2": 50,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -17536,23 +17537,23 @@
     4500000
    ]
   ],
-  "profit": -743539,
+  "profit": -735688,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 500000,
-  "sale_price": 4480485,
+  "sale_price": 4488750,
   "source": "sreality.cz",
   "title": "Prodej bytu 2+kk 50 m²",
   "town": "Pardubice",
-  "tx_cost": 224024,
+  "tx_cost": 224438,
   "url": "https://www.sreality.cz/detail/prodej/byt/2+kk/pardubice-zelene-predmesti-jana-palacha/2441633868"
  },
  "sreality-2443575372": {
   "active": true,
   "area_m2": 56,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -17576,16 +17577,16 @@
     5350000
    ]
   ],
-  "profit": -1142764,
+  "profit": -1133970,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 560000,
-  "sale_price": 5018143,
+  "sale_price": 5027400,
   "source": "sreality.cz",
   "title": "Prodej bytu 3+1 56 m²",
   "town": "Pardubice",
-  "tx_cost": 250907,
+  "tx_cost": 251370,
   "url": "https://www.sreality.cz/detail/prodej/byt/3+1/pardubice-polabiny-kosmonautu/2443575372"
  },
  "sreality-2444947532": {
@@ -17632,7 +17633,7 @@
   "active": true,
   "area_m2": 53,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -17656,16 +17657,16 @@
     4990000
    ]
   ],
-  "profit": -1008152,
+  "profit": -999829,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 530000,
-  "sale_price": 4749314,
+  "sale_price": 4758075,
   "source": "sreality.cz",
   "title": "Prodej bytu 2+1 53 m²",
   "town": "Pardubice",
-  "tx_cost": 237466,
+  "tx_cost": 237904,
   "url": "https://www.sreality.cz/detail/prodej/byt/2+1/pardubice-bile-predmesti-dasicka/2449866828"
  },
  "sreality-2456514636": {
@@ -17872,7 +17873,7 @@
   "active": true,
   "area_m2": 68,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -17895,16 +17896,16 @@
     6490000
    ]
   ],
-  "profit": -1381213,
+  "profit": -1370535,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 680000,
-  "sale_price": 6093460,
+  "sale_price": 6104700,
   "source": "sreality.cz",
   "title": "Prodej bytu 3+kk 68 m²",
   "town": "Pardubice",
-  "tx_cost": 304673,
+  "tx_cost": 305235,
   "url": "https://www.sreality.cz/detail/prodej/byt/3+kk/pardubice-zelene-predmesti-v-raji/2473414732"
  },
  "sreality-2474066764": {
@@ -18033,7 +18034,7 @@
   "active": true,
   "area_m2": 58,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -18057,16 +18058,16 @@
     7258000
    ]
   ],
-  "profit": -2900506,
+  "profit": -2891398,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 580000,
-  "sale_price": 5197363,
+  "sale_price": 5206950,
   "source": "sreality.cz",
   "title": "Prodej bytu 2+kk 58 m²",
   "town": "Pardubice",
-  "tx_cost": 259868,
+  "tx_cost": 260348,
   "url": "https://www.sreality.cz/detail/prodej/byt/2+kk/pardubice-bile-predmesti-strossova/2478809164"
  },
  "sreality-2479210572": {
@@ -18381,7 +18382,7 @@
   "district": "brno",
   "first_seen": "2026-12-26",
   "id": "sreality-2514821196",
-  "last_seen": "2026-12-29",
+  "last_seen": "2027-01-01",
   "location": "Černá Pole, Brno",
   "location_key": "brno",
   "missed": 0,
@@ -18451,7 +18452,7 @@
   "active": true,
   "area_m2": 50,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -18475,16 +18476,16 @@
     4999999
    ]
   ],
-  "profit": -1243538,
+  "profit": -1235686,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 500000,
-  "sale_price": 4480485,
+  "sale_price": 4488750,
   "source": "sreality.cz",
   "title": "Prodej bytu 2+1 50 m²",
   "town": "Pardubice",
-  "tx_cost": 224024,
+  "tx_cost": 224438,
   "url": "https://www.sreality.cz/detail/prodej/byt/2+1/pardubice-bile-predmesti-dasicka/2519756876"
  },
  "sreality-2520002636": {
@@ -18532,7 +18533,7 @@
   "active": true,
   "area_m2": 75,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -18556,17 +18557,17 @@
     5999000
    ]
   ],
-  "profit": -364309,
+  "profit": -352531,
   "pros": [
    "cena/m² o 15 % pod referencí",
    "čerstvý inzerát"
   ],
   "reno_cost": 750000,
-  "sale_price": 6720728,
+  "sale_price": 6733125,
   "source": "sreality.cz",
   "title": "Prodej bytu 3+1 75 m²",
   "town": "Pardubice",
-  "tx_cost": 336036,
+  "tx_cost": 336656,
   "url": "https://www.sreality.cz/detail/prodej/byt/3+1/pardubice-studanka-erno-kostala/2522415180"
  },
  "sreality-2532270156": {
@@ -18731,7 +18732,7 @@
   "active": true,
   "area_m2": 74,
   "arv_level": "okres",
-  "arv_ppm": 94151,
+  "arv_ppm": 94326,
   "condition": null,
   "confidence": "střední",
   "cons": [
@@ -18760,17 +18761,17 @@
     6290000
    ]
   ],
-  "profit": -742125,
+  "profit": -730438,
   "pros": [
    "cena snížena o 3 %",
    "čerstvý inzerát"
   ],
   "reno_cost": 740000,
-  "sale_price": 6618815,
+  "sale_price": 6631118,
   "source": "sreality.cz",
   "title": "Prodej bytu 3+kk 74 m²",
   "town": "Holice",
-  "tx_cost": 330941,
+  "tx_cost": 331556,
   "url": "https://www.sreality.cz/detail/prodej/byt/3+kk/holice-holice-pospisilova/2539675724"
  },
  "sreality-2540367948": {
@@ -18818,7 +18819,7 @@
   "active": true,
   "area_m2": 51,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -18842,23 +18843,23 @@
     5400000
    ]
   ],
-  "profit": -1568410,
+  "profit": -1560401,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 510000,
-  "sale_price": 4570095,
+  "sale_price": 4578525,
   "source": "sreality.cz",
   "title": "Prodej bytu 1+kk 51 m²",
   "town": "Pardubice",
-  "tx_cost": 228505,
+  "tx_cost": 228926,
   "url": "https://www.sreality.cz/detail/prodej/byt/1+kk/pardubice-zelene-predmesti-na-spravedlnosti/2542039116"
  },
  "sreality-2542497868": {
   "active": true,
   "area_m2": 58,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -18882,16 +18883,16 @@
     5190000
    ]
   ],
-  "profit": -832506,
+  "profit": -823398,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 580000,
-  "sale_price": 5197363,
+  "sale_price": 5206950,
   "source": "sreality.cz",
   "title": "Prodej bytu 3+kk 58 m²",
   "town": "Pardubice",
-  "tx_cost": 259868,
+  "tx_cost": 260348,
   "url": "https://www.sreality.cz/detail/prodej/byt/3+kk/pardubice-bile-predmesti-na-drazce/2542497868"
  },
  "sreality-2543472716": {
@@ -18978,7 +18979,7 @@
   "active": true,
   "area_m2": 58,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -19002,16 +19003,16 @@
     6532453
    ]
   ],
-  "profit": -2174959,
+  "profit": -2165850,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 580000,
-  "sale_price": 5197363,
+  "sale_price": 5206950,
   "source": "sreality.cz",
   "title": "Prodej bytu 2+kk 58 m²",
   "town": "Pardubice",
-  "tx_cost": 259868,
+  "tx_cost": 260348,
   "url": "https://www.sreality.cz/detail/prodej/byt/2+kk/pardubice-ohrazenice-u-sportovni-skoly/2549747788"
  },
  "sreality-2549997644": {
@@ -19221,7 +19222,7 @@
   "active": true,
   "area_m2": 53,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -19245,16 +19246,16 @@
     4700000
    ]
   ],
-  "profit": -718152,
+  "profit": -709829,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 530000,
-  "sale_price": 4749314,
+  "sale_price": 4758075,
   "source": "sreality.cz",
   "title": "Prodej bytu 2+kk 53 m²",
   "town": "Pardubice",
-  "tx_cost": 237466,
+  "tx_cost": 237904,
   "url": "https://www.sreality.cz/detail/prodej/byt/2+kk/pardubice-studanka-erno-kostala/2557608012"
  },
  "sreality-2559623244": {
@@ -19300,7 +19301,7 @@
   "active": true,
   "area_m2": 104,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -19325,17 +19326,17 @@
     7590000
    ]
   ],
-  "profit": 223438,
+  "profit": 239770,
   "pros": [
    "cena/m² o 23 % pod referencí",
    "čerstvý inzerát"
   ],
   "reno_cost": 1040000,
-  "sale_price": 9319409,
+  "sale_price": 9336600,
   "source": "sreality.cz",
   "title": "Prodej bytu 4+kk 104 m²",
   "town": "Pardubice",
-  "tx_cost": 465970,
+  "tx_cost": 466830,
   "url": "https://www.sreality.cz/detail/prodej/byt/4+kk/pardubice-zelene-predmesti-k-polabinam/2561278028"
  },
  "sreality-2562872140": {
@@ -19432,7 +19433,7 @@
   "district": "brno",
   "first_seen": "2026-12-25",
   "id": "sreality-2569478220",
-  "last_seen": "2026-12-29",
+  "last_seen": "2027-01-01",
   "location": "Horní Heršpice, Brno",
   "location_key": "brno",
   "missed": 0,
@@ -19542,7 +19543,7 @@
   "active": true,
   "area_m2": 28,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -19566,16 +19567,16 @@
     3890000
    ]
   ],
-  "profit": -1786382,
+  "profit": -1781985,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 280000,
-  "sale_price": 2509072,
+  "sale_price": 2513700,
   "source": "sreality.cz",
   "title": "Prodej bytu 1+kk 28 m²",
   "town": "Pardubice",
-  "tx_cost": 125454,
+  "tx_cost": 125685,
   "url": "https://www.sreality.cz/detail/prodej/byt/1+kk/pardubice-zelene-predmesti-palackeho-trida/2576445516"
  },
  "sreality-2578907724": {
@@ -19594,7 +19595,7 @@
   "district": "brno",
   "first_seen": "2026-12-25",
   "id": "sreality-2578907724",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "location": "Zábrdovice, Brno",
   "location_key": "brno",
   "missed": 0,
@@ -19799,7 +19800,7 @@
   "active": true,
   "area_m2": 56,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -19823,16 +19824,16 @@
     4890000
    ]
   ],
-  "profit": -682764,
+  "profit": -673970,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 560000,
-  "sale_price": 5018143,
+  "sale_price": 5027400,
   "source": "sreality.cz",
   "title": "Prodej bytu 3+1 56 m²",
   "town": "Pardubice",
-  "tx_cost": 250907,
+  "tx_cost": 251370,
   "url": "https://www.sreality.cz/detail/prodej/byt/3+1/pardubice-polabiny-krickova/2588230476"
  },
  "sreality-2589675596": {
@@ -19886,7 +19887,7 @@
   "active": true,
   "area_m2": 48,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -19910,16 +19911,16 @@
     5490000
    ]
   ],
-  "profit": -1883798,
+  "profit": -1876260,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 480000,
-  "sale_price": 4301266,
+  "sale_price": 4309200,
   "source": "sreality.cz",
   "title": "Prodej bytu 2+kk 48 m²",
   "town": "Pardubice",
-  "tx_cost": 215063,
+  "tx_cost": 215460,
   "url": "https://www.sreality.cz/detail/prodej/byt/2+kk/pardubice-stare-civice-preloucska/2593083468"
  },
  "sreality-2595078220": {
@@ -20007,7 +20008,7 @@
   "active": true,
   "area_m2": 35,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -20031,16 +20032,16 @@
     3690000
    ]
   ],
-  "profit": -1060477,
+  "profit": -1054981,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 350000,
-  "sale_price": 3136340,
+  "sale_price": 3142125,
   "source": "sreality.cz",
   "title": "Prodej bytu 1+1 35 m²",
   "town": "Pardubice",
-  "tx_cost": 156817,
+  "tx_cost": 157106,
   "url": "https://www.sreality.cz/detail/prodej/byt/1+1/pardubice-studanka-josefa-janacka/2602893388"
  },
  "sreality-2603438156": {
@@ -20126,7 +20127,7 @@
   "active": true,
   "area_m2": 85,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -20150,17 +20151,17 @@
     7090000
    ]
   ],
-  "profit": -704017,
+  "profit": -690669,
   "pros": [
    "cena/m² o 12 % pod referencí",
    "čerstvý inzerát"
   ],
   "reno_cost": 850000,
-  "sale_price": 7616824,
+  "sale_price": 7630875,
   "source": "sreality.cz",
   "title": "Prodej bytu 3+1 85 m²",
   "town": "Pardubice",
-  "tx_cost": 380841,
+  "tx_cost": 381544,
   "url": "https://www.sreality.cz/detail/prodej/byt/3+1/pardubice-zelene-predmesti-havlickova/2612920396"
  },
  "sreality-2616189004": {
@@ -20326,7 +20327,7 @@
   "active": true,
   "area_m2": 95,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -20351,17 +20352,17 @@
     6990000
    ]
   ],
-  "profit": 147275,
+  "profit": 162194,
   "pros": [
    "cena/m² o 22 % pod referencí",
    "čerstvý inzerát"
   ],
   "reno_cost": 950000,
-  "sale_price": 8512922,
+  "sale_price": 8528625,
   "source": "sreality.cz",
   "title": "Prodej bytu 4+1 95 m²",
   "town": "Pardubice",
-  "tx_cost": 425646,
+  "tx_cost": 426431,
   "url": "https://www.sreality.cz/detail/prodej/byt/4+1/pardubice-zelene-predmesti-gorkeho/2635575372"
  },
  "sreality-263614540": {
@@ -20448,7 +20449,7 @@
   "active": true,
   "area_m2": 63,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -20472,17 +20473,17 @@
     4590000
    ]
   ],
-  "profit": 143141,
+  "profit": 153034,
   "pros": [
    "cena/m² o 23 % pod referencí",
    "čerstvý inzerát"
   ],
   "reno_cost": 630000,
-  "sale_price": 5645411,
+  "sale_price": 5655825,
   "source": "sreality.cz",
   "title": "Prodej bytu 3+1 63 m²",
   "town": "Pardubice",
-  "tx_cost": 282271,
+  "tx_cost": 282791,
   "url": "https://www.sreality.cz/detail/prodej/byt/3+1/pardubice-cerna-za-bory-na-rybnickach/2644467788"
  },
  "sreality-2645127244": {
@@ -21092,7 +21093,7 @@
   "district": "brno",
   "first_seen": "2026-12-25",
   "id": "sreality-2722590796",
-  "last_seen": "2026-12-29",
+  "last_seen": "2027-01-01",
   "location": "Komárov, Brno",
   "location_key": "brno",
   "missed": 0,
@@ -21122,7 +21123,7 @@
   "active": true,
   "area_m2": 78,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -21146,17 +21147,17 @@
     6386000
    ]
   ],
-  "profit": -525921,
+  "profit": -513672,
   "pros": [
    "cena/m² o 13 % pod referencí",
    "čerstvý inzerát"
   ],
   "reno_cost": 780000,
-  "sale_price": 6989557,
+  "sale_price": 7002450,
   "source": "sreality.cz",
   "title": "Prodej bytu 3+1 78 m²",
   "town": "Pardubice",
-  "tx_cost": 349478,
+  "tx_cost": 350122,
   "url": "https://www.sreality.cz/detail/prodej/byt/3+1/pardubice-polabiny-druzby/2726125644"
  },
  "sreality-2737119308": {
@@ -21397,7 +21398,7 @@
   "active": true,
   "area_m2": 67,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -21421,17 +21422,17 @@
     4750000
    ]
   ],
-  "profit": 283657,
+  "profit": 294179,
   "pros": [
    "cena/m² o 25 % pod referencí",
    "čerstvý inzerát"
   ],
   "reno_cost": 670000,
-  "sale_price": 6003850,
+  "sale_price": 6014925,
   "source": "sreality.cz",
   "title": "Prodej bytu 2+kk 67 m²",
   "town": "Pardubice",
-  "tx_cost": 300192,
+  "tx_cost": 300746,
   "url": "https://www.sreality.cz/detail/prodej/byt/2+kk/pardubice-zelene-predmesti-jana-palacha/2761175116"
  },
  "sreality-2763546700": {
@@ -21649,7 +21650,7 @@
   "district": "brno",
   "first_seen": "2026-12-25",
   "id": "sreality-2769416268",
-  "last_seen": "2026-12-29",
+  "last_seen": "2027-01-01",
   "location": "Řečkovice, Brno",
   "location_key": "brno",
   "missed": 0,
@@ -21679,7 +21680,7 @@
   "active": true,
   "area_m2": 27,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -21703,16 +21704,16 @@
     4290000
    ]
   ],
-  "profit": -2261511,
+  "profit": -2257271,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 270000,
-  "sale_price": 2419462,
+  "sale_price": 2423925,
   "source": "sreality.cz",
   "title": "Prodej bytu 1+kk 27 m²",
   "town": "Pardubice",
-  "tx_cost": 120973,
+  "tx_cost": 121196,
   "url": "https://www.sreality.cz/detail/prodej/byt/1+kk/pardubice-ohrazenice-hradistska/277409868"
  },
  "sreality-2779013196": {
@@ -21769,7 +21770,7 @@
   "district": "brno",
   "first_seen": "2026-12-25",
   "id": "sreality-2783367244",
-  "last_seen": "2026-12-31",
+  "last_seen": "2027-01-01",
   "location": "Žabovřesky, Brno",
   "location_key": "brno",
   "missed": 0,
@@ -21879,7 +21880,7 @@
   "active": true,
   "area_m2": 64,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -21903,16 +21904,16 @@
     6680000
    ]
   ],
-  "profit": -1871730,
+  "profit": -1861680,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 640000,
-  "sale_price": 5735021,
+  "sale_price": 5745600,
   "source": "sreality.cz",
   "title": "Prodej bytu 3+1 64 m²",
   "town": "Pardubice",
-  "tx_cost": 286751,
+  "tx_cost": 287280,
   "url": "https://www.sreality.cz/detail/prodej/byt/3+1/pardubice-polabiny-varsavska/2785304652"
  },
  "sreality-2785767500": {
@@ -22256,7 +22257,7 @@
   "active": true,
   "area_m2": 66,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -22280,17 +22281,17 @@
     5400000
    ]
   ],
-  "profit": -441472,
+  "profit": -431108,
   "pros": [
    "cena/m² o 13 % pod referencí",
    "čerstvý inzerát"
   ],
   "reno_cost": 660000,
-  "sale_price": 5914240,
+  "sale_price": 5925150,
   "source": "sreality.cz",
   "title": "Prodej bytu 3+kk 66 m²",
   "town": "Pardubice",
-  "tx_cost": 295712,
+  "tx_cost": 296258,
   "url": "https://www.sreality.cz/detail/prodej/byt/3+kk/pardubice-bile-predmesti-na-drazce/2810314828"
  },
  "sreality-2815647820": {
@@ -22471,7 +22472,7 @@
   "active": true,
   "area_m2": 40,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -22495,23 +22496,23 @@
     3990000
    ]
   ],
-  "profit": -984831,
+  "profit": -978550,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 400000,
-  "sale_price": 3584388,
+  "sale_price": 3591000,
   "source": "sreality.cz",
   "title": "Prodej bytu 1+1 40 m²",
   "town": "Pardubice",
-  "tx_cost": 179219,
+  "tx_cost": 179550,
   "url": "https://www.sreality.cz/detail/prodej/byt/1+1/pardubice-zelene-predmesti-palackeho-trida/2823839820"
  },
  "sreality-2824650828": {
   "active": true,
   "area_m2": 79,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -22535,16 +22536,16 @@
     6990000
    ]
   ],
-  "profit": -1054792,
+  "profit": -1042386,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 790000,
-  "sale_price": 7079166,
+  "sale_price": 7092225,
   "source": "sreality.cz",
   "title": "Prodej bytu 3+kk 79 m²",
   "town": "Pardubice",
-  "tx_cost": 353958,
+  "tx_cost": 354611,
   "url": "https://www.sreality.cz/detail/prodej/byt/3+kk/pardubice-svitkov-kremenska/2824650828"
  },
  "sreality-2826342476": {
@@ -22631,7 +22632,7 @@
   "active": true,
   "area_m2": 73,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -22655,16 +22656,16 @@
     6854000
    ]
   ],
-  "profit": -1369567,
+  "profit": -1358104,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 730000,
-  "sale_price": 6541508,
+  "sale_price": 6553575,
   "source": "sreality.cz",
   "title": "Prodej bytu 3+kk 73 m²",
   "town": "Pardubice",
-  "tx_cost": 327075,
+  "tx_cost": 327679,
   "url": "https://www.sreality.cz/detail/prodej/byt/3+kk/pardubice-trnova-jozefa-gabcika/2832797772"
  },
  "sreality-2834194508": {
@@ -22711,7 +22712,7 @@
   "active": true,
   "area_m2": 83,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -22735,17 +22736,17 @@
     5975000
    ]
   ],
-  "profit": 260725,
+  "profit": 273759,
   "pros": [
    "cena/m² o 24 % pod referencí",
    "čerstvý inzerát"
   ],
   "reno_cost": 830000,
-  "sale_price": 7437605,
+  "sale_price": 7451325,
   "source": "sreality.cz",
   "title": "Prodej bytu 4+kk 83 m²",
   "town": "Pardubice",
-  "tx_cost": 371880,
+  "tx_cost": 372566,
   "url": "https://www.sreality.cz/detail/prodej/byt/4+kk/pardubice-zelene-predmesti/2836611916"
  },
  "sreality-2836619340": {
@@ -22992,7 +22993,7 @@
   "active": true,
   "area_m2": 78,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -23016,17 +23017,17 @@
     6490000
    ]
   ],
-  "profit": -629921,
+  "profit": -617672,
   "pros": [
    "cena/m² o 12 % pod referencí",
    "čerstvý inzerát"
   ],
   "reno_cost": 780000,
-  "sale_price": 6989557,
+  "sale_price": 7002450,
   "source": "sreality.cz",
   "title": "Prodej bytu 3+kk 78 m²",
   "town": "Pardubice",
-  "tx_cost": 349478,
+  "tx_cost": 350122,
   "url": "https://www.sreality.cz/detail/prodej/byt/3+kk/pardubice-svitkov-popkovicka/2850476108"
  },
  "sreality-285069388": {
@@ -23247,7 +23248,7 @@
   "active": true,
   "area_m2": 58,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -23271,24 +23272,24 @@
     4550000
    ]
   ],
-  "profit": -192506,
+  "profit": -183398,
   "pros": [
    "cena/m² o 17 % pod referencí",
    "čerstvý inzerát"
   ],
   "reno_cost": 580000,
-  "sale_price": 5197363,
+  "sale_price": 5206950,
   "source": "sreality.cz",
   "title": "Prodej bytu 3+1 58 m²",
   "town": "Pardubice",
-  "tx_cost": 259868,
+  "tx_cost": 260348,
   "url": "https://www.sreality.cz/detail/prodej/byt/3+1/pardubice-polabiny-varsavska/2863849548"
  },
  "sreality-2867859532": {
   "active": true,
   "area_m2": 26,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -23312,16 +23313,16 @@
     3650000
    ]
   ],
-  "profit": -1696640,
+  "profit": -1692558,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 260000,
-  "sale_price": 2329852,
+  "sale_price": 2334150,
   "source": "sreality.cz",
   "title": "Prodej bytu 1+kk 26 m²",
   "town": "Pardubice",
-  "tx_cost": 116493,
+  "tx_cost": 116708,
   "url": "https://www.sreality.cz/detail/prodej/byt/1+kk/pardubice-polabiny-kosmonautu/2867859532"
  },
  "sreality-2871165004": {
@@ -23621,7 +23622,7 @@
   "active": true,
   "area_m2": 133,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -23646,17 +23647,17 @@
     10592285
    ]
   ],
-  "profit": -600099,
+  "profit": -579214,
   "pros": [
    "cena/m² o 16 % pod referencí",
    "čerstvý inzerát"
   ],
   "reno_cost": 1330000,
-  "sale_price": 11918090,
+  "sale_price": 11940075,
   "source": "sreality.cz",
   "title": "Prodej bytu 4+kk 133 m²",
   "town": "Pardubice",
-  "tx_cost": 595905,
+  "tx_cost": 597004,
   "url": "https://www.sreality.cz/detail/prodej/byt/4+kk/pardubice-ohrazenice-u-sportovni-skoly/2895286348"
  },
  "sreality-2897470284": {
@@ -23703,7 +23704,7 @@
   "active": true,
   "area_m2": 81,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -23727,17 +23728,17 @@
     6290000
    ]
   ],
-  "profit": -204534,
+  "profit": -191814,
   "pros": [
    "cena/m² o 18 % pod referencí",
    "čerstvý inzerát"
   ],
   "reno_cost": 810000,
-  "sale_price": 7258386,
+  "sale_price": 7271775,
   "source": "sreality.cz",
   "title": "Prodej bytu 3+1 81 m²",
   "town": "Pardubice",
-  "tx_cost": 362919,
+  "tx_cost": 363589,
   "url": "https://www.sreality.cz/detail/prodej/byt/3+1/pardubice-polabiny-sedlackova/2898944076"
  },
  "sreality-2899996748": {
@@ -23945,7 +23946,7 @@
   "active": true,
   "area_m2": 73,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -23969,16 +23970,16 @@
     6250000
    ]
   ],
-  "profit": -765567,
+  "profit": -754104,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 730000,
-  "sale_price": 6541508,
+  "sale_price": 6553575,
   "source": "sreality.cz",
   "title": "Prodej bytu 3+1 73 m²",
   "town": "Pardubice",
-  "tx_cost": 327075,
+  "tx_cost": 327679,
   "url": "https://www.sreality.cz/detail/prodej/byt/3+1/pardubice-zelene-predmesti-jiraskova/291516492"
  },
  "sreality-2916159564": {
@@ -24201,7 +24202,7 @@
   "active": true,
   "area_m2": 62,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -24225,17 +24226,17 @@
     5190000
    ]
   ],
-  "profit": -531989,
+  "profit": -522252,
   "pros": [
    "cena/m² o 11 % pod referencí",
    "čerstvý inzerát"
   ],
   "reno_cost": 620000,
-  "sale_price": 5555801,
+  "sale_price": 5566050,
   "source": "sreality.cz",
   "title": "Prodej bytu 3+1 62 m²",
   "town": "Pardubice",
-  "tx_cost": 277790,
+  "tx_cost": 278302,
   "url": "https://www.sreality.cz/detail/prodej/byt/3+1/pardubice-polabiny-druzstevni/2936037452"
  },
  "sreality-2938982476": {
@@ -24281,7 +24282,7 @@
   "active": true,
   "area_m2": 66,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -24309,18 +24310,18 @@
     4990000
    ]
   ],
-  "profit": -31472,
+  "profit": -21108,
   "pros": [
    "cena/m² o 20 % pod referencí",
    "cena snížena o 2 %",
    "čerstvý inzerát"
   ],
   "reno_cost": 660000,
-  "sale_price": 5914240,
+  "sale_price": 5925150,
   "source": "sreality.cz",
   "title": "Prodej bytu 2+kk 66 m²",
   "town": "Pardubice",
-  "tx_cost": 295712,
+  "tx_cost": 296258,
   "url": "https://www.sreality.cz/detail/prodej/byt/2+kk/pardubice-zelene-predmesti-stefanikova/2939535436"
  },
  "sreality-29450316": {
@@ -24368,7 +24369,7 @@
   "active": true,
   "area_m2": 35,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -24392,16 +24393,16 @@
     4290000
    ]
   ],
-  "profit": -1660477,
+  "profit": -1654981,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 350000,
-  "sale_price": 3136340,
+  "sale_price": 3142125,
   "source": "sreality.cz",
   "title": "Prodej bytu 1+kk 35 m²",
   "town": "Pardubice",
-  "tx_cost": 156817,
+  "tx_cost": 157106,
   "url": "https://www.sreality.cz/detail/prodej/byt/1+kk/pardubice-studanka-pod-studankou/2945712204"
  },
  "sreality-2947350604": {
@@ -24488,7 +24489,7 @@
   "active": true,
   "area_m2": 58,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -24512,16 +24513,16 @@
     4990000
    ]
   ],
-  "profit": -632506,
+  "profit": -623398,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 580000,
-  "sale_price": 5197363,
+  "sale_price": 5206950,
   "source": "sreality.cz",
   "title": "Prodej bytu 2+1 58 m²",
   "town": "Pardubice",
-  "tx_cost": 259868,
+  "tx_cost": 260348,
   "url": "https://www.sreality.cz/detail/prodej/byt/2+1/pardubice-polabiny-belehradska/2969763916"
  },
  "sreality-2978480204": {
@@ -24649,7 +24650,7 @@
   "active": true,
   "area_m2": 56,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -24673,23 +24674,23 @@
     4900000
    ]
   ],
-  "profit": -692764,
+  "profit": -683970,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 560000,
-  "sale_price": 5018143,
+  "sale_price": 5027400,
   "source": "sreality.cz",
   "title": "Prodej bytu 3+1 56 m²",
   "town": "Pardubice",
-  "tx_cost": 250907,
+  "tx_cost": 251370,
   "url": "https://www.sreality.cz/detail/prodej/byt/3+1/pardubice-polabiny-varsavska/2986852428"
  },
  "sreality-2991587404": {
   "active": true,
   "area_m2": 59,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -24713,16 +24714,16 @@
     5390000
    ]
   ],
-  "profit": -957376,
+  "profit": -948111,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 590000,
-  "sale_price": 5286972,
+  "sale_price": 5296725,
   "source": "sreality.cz",
   "title": "Prodej bytu 2+kk 59 m²",
   "town": "Pardubice",
-  "tx_cost": 264349,
+  "tx_cost": 264836,
   "url": "https://www.sreality.cz/detail/prodej/byt/2+kk/pardubice-zelene-predmesti-jana-palacha/2991587404"
  },
  "sreality-2998411340": {
@@ -25128,7 +25129,7 @@
   "active": true,
   "area_m2": 40,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -25152,16 +25153,16 @@
     3890000
    ]
   ],
-  "profit": -884831,
+  "profit": -878550,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 400000,
-  "sale_price": 3584388,
+  "sale_price": 3591000,
   "source": "sreality.cz",
   "title": "Prodej bytu 1+kk 40 m²",
   "town": "Pardubice",
-  "tx_cost": 179219,
+  "tx_cost": 179550,
   "url": "https://www.sreality.cz/detail/prodej/byt/1+kk/pardubice-zelene-predmesti-palackeho-trida/3026853964"
  },
  "sreality-3031864140": {
@@ -25249,7 +25250,7 @@
   "active": true,
   "area_m2": 50,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -25273,23 +25274,23 @@
     5940000
    ]
   ],
-  "profit": -2183539,
+  "profit": -2175688,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 500000,
-  "sale_price": 4480485,
+  "sale_price": 4488750,
   "source": "sreality.cz",
   "title": "Prodej bytu 1+1 50 m²",
   "town": "Pardubice",
-  "tx_cost": 224024,
+  "tx_cost": 224438,
   "url": "https://www.sreality.cz/detail/prodej/byt/1+1/pardubice-studanka-jana-zajice/3034783820"
  },
  "sreality-3039236172": {
   "active": true,
   "area_m2": 113,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -25314,17 +25315,17 @@
     8890000
    ]
   ],
-  "profit": -400399,
+  "profit": -382654,
   "pros": [
    "cena/m² o 17 % pod referencí",
    "čerstvý inzerát"
   ],
   "reno_cost": 1130000,
-  "sale_price": 10125896,
+  "sale_price": 10144575,
   "source": "sreality.cz",
   "title": "Prodej bytu 4+1 113 m²",
   "town": "Pardubice",
-  "tx_cost": 506295,
+  "tx_cost": 507229,
   "url": "https://www.sreality.cz/detail/prodej/byt/4+1/pardubice-zelene-predmesti-sokolovska/3039236172"
  },
  "sreality-3043287116": {
@@ -25510,7 +25511,7 @@
   "active": true,
   "area_m2": 64,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -25534,23 +25535,23 @@
     6990000
    ]
   ],
-  "profit": -2181730,
+  "profit": -2171680,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 640000,
-  "sale_price": 5735021,
+  "sale_price": 5745600,
   "source": "sreality.cz",
   "title": "Prodej bytu 2+kk 64 m²",
   "town": "Pardubice",
-  "tx_cost": 286751,
+  "tx_cost": 287280,
   "url": "https://www.sreality.cz/detail/prodej/byt/2+kk/pardubice-bile-predmesti-studanecka/306253900"
  },
  "sreality-3063255116": {
   "active": true,
   "area_m2": 44,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -25574,16 +25575,16 @@
     5699000
    ]
   ],
-  "profit": -2393315,
+  "profit": -2386405,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 440000,
-  "sale_price": 3942827,
+  "sale_price": 3950100,
   "source": "sreality.cz",
   "title": "Prodej bytu 1+kk 44 m²",
   "town": "Pardubice",
-  "tx_cost": 197141,
+  "tx_cost": 197505,
   "url": "https://www.sreality.cz/detail/prodej/byt/1+kk/pardubice-bile-predmesti-strossova/3063255116"
  },
  "sreality-3068432460": {
@@ -25713,7 +25714,7 @@
   "active": true,
   "area_m2": 32,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -25737,16 +25738,16 @@
     4990000
    ]
   ],
-  "profit": -2585865,
+  "profit": -2580840,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 320000,
-  "sale_price": 2867510,
+  "sale_price": 2872800,
   "source": "sreality.cz",
   "title": "Prodej bytu 2+kk 32 m²",
   "town": "Pardubice",
-  "tx_cost": 143376,
+  "tx_cost": 143640,
   "url": "https://www.sreality.cz/detail/prodej/byt/2+kk/pardubice-ohrazenice-hradistska/3079204940"
  },
  "sreality-308854860": {
@@ -25834,7 +25835,7 @@
   "active": true,
   "area_m2": 57,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -25858,16 +25859,16 @@
     5390000
    ]
   ],
-  "profit": -1107635,
+  "profit": -1098684,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 570000,
-  "sale_price": 5107753,
+  "sale_price": 5117175,
   "source": "sreality.cz",
   "title": "Prodej bytu 3+1 57 m²",
   "town": "Pardubice",
-  "tx_cost": 255388,
+  "tx_cost": 255859,
   "url": "https://www.sreality.cz/detail/prodej/byt/3+1/pardubice-bile-predmesti-sezemicka/309620812"
  },
  "sreality-3096993868": {
@@ -26011,7 +26012,7 @@
   "active": true,
   "area_m2": 41,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -26035,23 +26036,23 @@
     3990000
    ]
   ],
-  "profit": -909702,
+  "profit": -903264,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 410000,
-  "sale_price": 3673998,
+  "sale_price": 3680775,
   "source": "sreality.cz",
   "title": "Prodej bytu 2+kk 41 m²",
   "town": "Pardubice",
-  "tx_cost": 183700,
+  "tx_cost": 184039,
   "url": "https://www.sreality.cz/detail/prodej/byt/2+kk/pardubice-zelene-predmesti-lexova/3100667980"
  },
  "sreality-3101712460": {
   "active": true,
   "area_m2": 63,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -26075,17 +26076,17 @@
     5190000
    ]
   ],
-  "profit": -456859,
+  "profit": -446966,
   "pros": [
    "cena/m² o 13 % pod referencí",
    "čerstvý inzerát"
   ],
   "reno_cost": 630000,
-  "sale_price": 5645411,
+  "sale_price": 5655825,
   "source": "sreality.cz",
   "title": "Prodej bytu 3+1 63 m²",
   "town": "Pardubice",
-  "tx_cost": 282271,
+  "tx_cost": 282791,
   "url": "https://www.sreality.cz/detail/prodej/byt/3+1/pardubice-pardubice-vii/3101712460"
  },
  "sreality-3106426956": {
@@ -26133,7 +26134,7 @@
   "active": true,
   "area_m2": 33,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -26157,23 +26158,23 @@
     3390000
    ]
   ],
-  "profit": -910736,
+  "profit": -905554,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 330000,
-  "sale_price": 2957120,
+  "sale_price": 2962575,
   "source": "sreality.cz",
   "title": "Prodej bytu 1+kk 33 m²",
   "town": "Pardubice",
-  "tx_cost": 147856,
+  "tx_cost": 148129,
   "url": "https://www.sreality.cz/detail/prodej/byt/1+kk/pardubice-studanka-jana-zajice/3109748812"
  },
  "sreality-3116044364": {
   "active": true,
   "area_m2": 55,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -26197,16 +26198,16 @@
     5690000
    ]
   ],
-  "profit": -1557893,
+  "profit": -1549256,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 550000,
-  "sale_price": 4928534,
+  "sale_price": 4937625,
   "source": "sreality.cz",
   "title": "Prodej bytu 3+1 55 m²",
   "town": "Pardubice",
-  "tx_cost": 246427,
+  "tx_cost": 246881,
   "url": "https://www.sreality.cz/detail/prodej/byt/3+1/pardubice-polabiny-belehradska/3116044364"
  },
  "sreality-312152908": {
@@ -26333,7 +26334,7 @@
   "active": true,
   "area_m2": 55,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -26357,23 +26358,23 @@
     7150000
    ]
   ],
-  "profit": -3017893,
+  "profit": -3009256,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 550000,
-  "sale_price": 4928534,
+  "sale_price": 4937625,
   "source": "sreality.cz",
   "title": "Prodej bytu 2+1 55 m²",
   "town": "Pardubice",
-  "tx_cost": 246427,
+  "tx_cost": 246881,
   "url": "https://www.sreality.cz/detail/prodej/byt/2+1/pardubice-pardubicky-vychodni/3133235276"
  },
  "sreality-313352268": {
   "active": true,
   "area_m2": 82,
   "arv_level": "okres",
-  "arv_ppm": 67296,
+  "arv_ppm": 67303,
   "condition": null,
   "confidence": "střední",
   "cons": [
@@ -26398,23 +26399,23 @@
     6490000
    ]
   ],
-  "profit": -2329760,
+  "profit": -2329241,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 820000,
-  "sale_price": 5242358,
+  "sale_price": 5242904,
   "source": "sreality.cz",
   "title": "Prodej bytu 3+1 82 m²",
   "town": "Dobruška",
-  "tx_cost": 262118,
+  "tx_cost": 262145,
   "url": "https://www.sreality.cz/detail/prodej/byt/3+1/dobruska-dobruska-za-universitou/313352268"
  },
  "sreality-3135995980": {
   "active": true,
   "area_m2": 82,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -26438,16 +26439,16 @@
     9950000
    ]
   ],
-  "profit": -3789404,
+  "profit": -3776528,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 820000,
-  "sale_price": 7347995,
+  "sale_price": 7361550,
   "source": "sreality.cz",
   "title": "Prodej bytu 3+kk 82 m²",
   "town": "Pardubice",
-  "tx_cost": 367400,
+  "tx_cost": 368078,
   "url": "https://www.sreality.cz/detail/prodej/byt/3+kk/pardubice-zelene-predmesti-bratrancu-veverkovych/3135995980"
  },
  "sreality-3137499212": {
@@ -26590,7 +26591,7 @@
   "active": true,
   "area_m2": 55,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -26614,16 +26615,16 @@
     5760000
    ]
   ],
-  "profit": -1627893,
+  "profit": -1619256,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 550000,
-  "sale_price": 4928534,
+  "sale_price": 4937625,
   "source": "sreality.cz",
   "title": "Prodej bytu 2+kk 55 m²",
   "town": "Pardubice",
-  "tx_cost": 246427,
+  "tx_cost": 246881,
   "url": "https://www.sreality.cz/detail/prodej/byt/2+kk/pardubice-trnova-jozefa-gabcika/3145723980"
  },
  "sreality-3151847500": {
@@ -26791,7 +26792,7 @@
   "active": true,
   "area_m2": 50,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -26815,16 +26816,16 @@
     4700000
    ]
   ],
-  "profit": -943539,
+  "profit": -935688,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 500000,
-  "sale_price": 4480485,
+  "sale_price": 4488750,
   "source": "sreality.cz",
   "title": "Prodej bytu 2+1 50 m²",
   "town": "Pardubice",
-  "tx_cost": 224024,
+  "tx_cost": 224438,
   "url": "https://www.sreality.cz/detail/prodej/byt/2+1/pardubice-bile-predmesti-dasicka/3159830604"
  },
  "sreality-3165126732": {
@@ -27002,7 +27003,7 @@
   "active": true,
   "area_m2": 39,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -27026,16 +27027,16 @@
     3800000
    ]
   ],
-  "profit": -869961,
+  "profit": -863836,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 390000,
-  "sale_price": 3494778,
+  "sale_price": 3501225,
   "source": "sreality.cz",
   "title": "Prodej bytu 1+1 39 m²",
   "town": "Pardubice",
-  "tx_cost": 174739,
+  "tx_cost": 175061,
   "url": "https://www.sreality.cz/detail/prodej/byt/1+1/pardubice-zelene-predmesti-jindrisska/3180863564"
  },
  "sreality-3188457548": {
@@ -27200,7 +27201,7 @@
   "active": true,
   "area_m2": 72,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -27224,23 +27225,23 @@
     6500000
    ]
   ],
-  "profit": -1090697,
+  "profit": -1079390,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 720000,
-  "sale_price": 6451898,
+  "sale_price": 6463800,
   "source": "sreality.cz",
   "title": "Prodej bytu 3+1 72 m²",
   "town": "Pardubice",
-  "tx_cost": 322595,
+  "tx_cost": 323190,
   "url": "https://www.sreality.cz/detail/prodej/byt/3+1/pardubice-zelene-predmesti-palackeho-trida/3197268044"
  },
  "sreality-3197595724": {
   "active": true,
   "area_m2": 79,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -27264,24 +27265,24 @@
     6490000
    ]
   ],
-  "profit": -554792,
+  "profit": -542386,
   "pros": [
    "cena/m² o 13 % pod referencí",
    "čerstvý inzerát"
   ],
   "reno_cost": 790000,
-  "sale_price": 7079166,
+  "sale_price": 7092225,
   "source": "sreality.cz",
   "title": "Prodej bytu 3+1 79 m²",
   "town": "Pardubice",
-  "tx_cost": 353958,
+  "tx_cost": 354611,
   "url": "https://www.sreality.cz/detail/prodej/byt/3+1/pardubice-zelene-predmesti-sukova-trida/3197595724"
  },
  "sreality-3200278604": {
   "active": true,
   "area_m2": 32,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -27305,16 +27306,16 @@
     3597000
    ]
   ],
-  "profit": -1192865,
+  "profit": -1187840,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 320000,
-  "sale_price": 2867510,
+  "sale_price": 2872800,
   "source": "sreality.cz",
   "title": "Prodej bytu 1+kk 32 m²",
   "town": "Pardubice",
-  "tx_cost": 143376,
+  "tx_cost": 143640,
   "url": "https://www.sreality.cz/detail/prodej/byt/1+kk/pardubice-polabiny-druzby/3200278604"
  },
  "sreality-3202048076": {
@@ -27482,7 +27483,7 @@
   "active": true,
   "area_m2": 125,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -27507,16 +27508,16 @@
     14765000
    ]
   ],
-  "profit": -5373848,
+  "profit": -5354219,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 1250000,
-  "sale_price": 11201212,
+  "sale_price": 11221875,
   "source": "sreality.cz",
   "title": "Prodej bytu 4+kk 125 m²",
   "town": "Pardubice",
-  "tx_cost": 560061,
+  "tx_cost": 561094,
   "url": "https://www.sreality.cz/detail/prodej/byt/4+kk/pardubice-trnova-jozefa-gabcika/3214209100"
  },
  "sreality-321527884": {
@@ -28057,7 +28058,7 @@
   "district": "brno",
   "first_seen": "2026-12-26",
   "id": "sreality-3279958092",
-  "last_seen": "2026-12-29",
+  "last_seen": "2027-01-01",
   "location": "Černá Pole, Brno",
   "location_key": "brno",
   "missed": 0,
@@ -28299,7 +28300,7 @@
   "district": "brno",
   "first_seen": "2026-12-25",
   "id": "sreality-3305672780",
-  "last_seen": "2026-12-29",
+  "last_seen": "2027-01-01",
   "location": "Černovice, Brno",
   "location_key": "brno",
   "missed": 0,
@@ -28370,7 +28371,7 @@
   "active": true,
   "area_m2": 53,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -28394,16 +28395,16 @@
     6046666
    ]
   ],
-  "profit": -2064818,
+  "profit": -2056495,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 530000,
-  "sale_price": 4749314,
+  "sale_price": 4758075,
   "source": "sreality.cz",
   "title": "Prodej bytu 2+kk 53 m²",
   "town": "Pardubice",
-  "tx_cost": 237466,
+  "tx_cost": 237904,
   "url": "https://www.sreality.cz/detail/prodej/byt/2+kk/pardubice-ohrazenice-u-sportovni-skoly/3322159180"
  },
  "sreality-3322638412": {
@@ -28766,6 +28767,46 @@
   "tx_cost": 737988,
   "url": "https://www.sreality.cz/detail/prodej/byt/3+kk/brno-cerna-pole-trida-generala-piky/3352186956"
  },
+ "sreality-3361493068": {
+  "active": true,
+  "area_m2": 38,
+  "arv_level": "okres",
+  "arv_ppm": 67303,
+  "condition": null,
+  "confidence": "střední",
+  "cons": [
+   "reference z okresu, ne z města",
+   "stav neověřen"
+  ],
+  "disposition": "1+1",
+  "district": "rychnov-nad-kneznou",
+  "first_seen": "2027-01-01",
+  "id": "sreality-3361493068",
+  "last_seen": "2027-01-01",
+  "location": "Dobruška, Dobruška",
+  "location_key": "rychnov-nad-kneznou",
+  "missed": 0,
+  "notified": false,
+  "price_czk": 2890000,
+  "price_per_m2": 76053,
+  "prices": [
+   [
+    "2027-01-01",
+    2890000
+   ]
+  ],
+  "profit": -961844,
+  "pros": [
+   "čerstvý inzerát"
+  ],
+  "reno_cost": 380000,
+  "sale_price": 2429638,
+  "source": "sreality.cz",
+  "title": "Prodej bytu 1+1 38 m²",
+  "town": "Dobruška",
+  "tx_cost": 121482,
+  "url": "https://www.sreality.cz/detail/prodej/byt/1+1/dobruska-dobruska-laichterova/3361493068"
+ },
  "sreality-3361693772": {
   "active": true,
   "area_m2": 37,
@@ -28886,6 +28927,45 @@
   "town": "Brno",
   "tx_cost": 346136,
   "url": "https://www.sreality.cz/detail/prodej/byt/2+kk/brno-zabrdovice-bratislavska/3366178892"
+ },
+ "sreality-336810060": {
+  "active": true,
+  "area_m2": 60,
+  "arv_level": "město",
+  "arv_ppm": 94500,
+  "condition": null,
+  "confidence": "vysoká",
+  "cons": [
+   "stav neověřen"
+  ],
+  "disposition": "2+kk",
+  "district": "pardubice",
+  "first_seen": "2027-01-01",
+  "id": "sreality-336810060",
+  "last_seen": "2027-01-01",
+  "location": "Svítkov, Pardubice",
+  "location_key": "pardubice",
+  "missed": 0,
+  "notified": false,
+  "price_czk": 6000000,
+  "price_per_m2": 100000,
+  "prices": [
+   [
+    "2027-01-01",
+    6000000
+   ]
+  ],
+  "profit": -1482825,
+  "pros": [
+   "čerstvý inzerát"
+  ],
+  "reno_cost": 600000,
+  "sale_price": 5386500,
+  "source": "sreality.cz",
+  "title": "Prodej bytu 2+kk 60 m²",
+  "town": "Pardubice",
+  "tx_cost": 269325,
+  "url": "https://www.sreality.cz/detail/prodej/byt/2+kk/pardubice-svitkov-kremenska/336810060"
  },
  "sreality-3368898636": {
   "active": true,
@@ -29050,7 +29130,7 @@
   "active": true,
   "area_m2": 77,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -29074,17 +29154,17 @@
     6395000
    ]
   ],
-  "profit": -610050,
+  "profit": -597959,
   "pros": [
    "cena/m² o 12 % pod referencí",
    "čerstvý inzerát"
   ],
   "reno_cost": 770000,
-  "sale_price": 6899947,
+  "sale_price": 6912675,
   "source": "sreality.cz",
   "title": "Prodej bytu 3+1 77 m²",
   "town": "Pardubice",
-  "tx_cost": 344997,
+  "tx_cost": 345634,
   "url": "https://www.sreality.cz/detail/prodej/byt/3+1/pardubice-studanka-bartonova/3380682828"
  },
  "sreality-3381481548": {
@@ -29169,7 +29249,7 @@
   "active": true,
   "area_m2": 31,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -29193,16 +29273,16 @@
     3650000
    ]
   ],
-  "profit": -1320994,
+  "profit": -1316126,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 310000,
-  "sale_price": 2777901,
+  "sale_price": 2783025,
   "source": "sreality.cz",
   "title": "Prodej bytu 1+kk 31 m²",
   "town": "Pardubice",
-  "tx_cost": 138895,
+  "tx_cost": 139151,
   "url": "https://www.sreality.cz/detail/prodej/byt/1+kk/pardubice-zelene-predmesti-palackeho-trida/3383038028"
  },
  "sreality-3388502092": {
@@ -29291,7 +29371,7 @@
   "active": true,
   "area_m2": 17,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -29315,16 +29395,16 @@
     2475000
    ]
   ],
-  "profit": -1197803,
+  "profit": -1195134,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 170000,
-  "sale_price": 1523365,
+  "sale_price": 1526175,
   "source": "sreality.cz",
   "title": "Prodej bytu 1+kk 17 m²",
   "town": "Pardubice",
-  "tx_cost": 76168,
+  "tx_cost": 76309,
   "url": "https://www.sreality.cz/detail/prodej/byt/1+kk/pardubice-zelene-predmesti-chrudimska/3396362316"
  },
  "sreality-3399775052": {
@@ -29372,7 +29452,7 @@
   "active": true,
   "area_m2": 28,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -29396,23 +29476,23 @@
     3990000
    ]
   ],
-  "profit": -1886382,
+  "profit": -1881985,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 280000,
-  "sale_price": 2509072,
+  "sale_price": 2513700,
   "source": "sreality.cz",
   "title": "Prodej bytu 1+kk 28 m²",
   "town": "Pardubice",
-  "tx_cost": 125454,
+  "tx_cost": 125685,
   "url": "https://www.sreality.cz/detail/prodej/byt/1+kk/pardubice-ohrazenice-hradistska/3402588236"
  },
  "sreality-3406041932": {
   "active": true,
   "area_m2": 40,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -29436,16 +29516,16 @@
     5289000
    ]
   ],
-  "profit": -2283831,
+  "profit": -2277550,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 400000,
-  "sale_price": 3584388,
+  "sale_price": 3591000,
   "source": "sreality.cz",
   "title": "Prodej bytu 1+kk 40 m²",
   "town": "Pardubice",
-  "tx_cost": 179219,
+  "tx_cost": 179550,
   "url": "https://www.sreality.cz/detail/prodej/byt/1+kk/pardubice-zelene-predmesti-jiraskova/3406041932"
  },
  "sreality-3406238540": {
@@ -29733,7 +29813,7 @@
   "active": true,
   "area_m2": 63,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -29757,23 +29837,23 @@
     7984000
    ]
   ],
-  "profit": -3250859,
+  "profit": -3240966,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 630000,
-  "sale_price": 5645411,
+  "sale_price": 5655825,
   "source": "sreality.cz",
   "title": "Prodej bytu 2+kk 63 m²",
   "town": "Pardubice",
-  "tx_cost": 282271,
+  "tx_cost": 282791,
   "url": "https://www.sreality.cz/detail/prodej/byt/2+kk/pardubice-bile-predmesti-strossova/3424686156"
  },
  "sreality-3427295308": {
   "active": true,
   "area_m2": 72,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -29797,16 +29877,16 @@
     6749000
    ]
   ],
-  "profit": -1339697,
+  "profit": -1328390,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 720000,
-  "sale_price": 6451898,
+  "sale_price": 6463800,
   "source": "sreality.cz",
   "title": "Prodej bytu 3+1 72 m²",
   "town": "Pardubice",
-  "tx_cost": 322595,
+  "tx_cost": 323190,
   "url": "https://www.sreality.cz/detail/prodej/byt/3+1/pardubice-polabiny-brozikova/3427295308"
  },
  "sreality-3428409932": {
@@ -30103,7 +30183,7 @@
   "active": true,
   "area_m2": 63,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -30127,17 +30207,17 @@
     4350000
    ]
   ],
-  "profit": 383141,
+  "profit": 393034,
   "pros": [
    "cena/m² o 27 % pod referencí",
    "čerstvý inzerát"
   ],
   "reno_cost": 630000,
-  "sale_price": 5645411,
+  "sale_price": 5655825,
   "source": "sreality.cz",
   "title": "Prodej bytu 3+1 63 m²",
   "town": "Pardubice",
-  "tx_cost": 282271,
+  "tx_cost": 282791,
   "url": "https://www.sreality.cz/detail/prodej/byt/3+1/pardubice-polabiny-prodlouzena/3448422476"
  },
  "sreality-3450011724": {
@@ -30154,10 +30234,10 @@
   "district": "brno",
   "first_seen": "2026-12-25",
   "id": "sreality-3450011724",
-  "last_seen": "2026-12-25",
+  "last_seen": "2027-01-01",
   "location": "Bystrc, Brno",
   "location_key": "brno",
-  "missed": 1,
+  "missed": 0,
   "notified": true,
   "notified_price": 8700000,
   "price_czk": 8700000,
@@ -30185,7 +30265,7 @@
   "active": true,
   "area_m2": 56,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -30209,16 +30289,16 @@
     4790000
    ]
   ],
-  "profit": -582764,
+  "profit": -573970,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 560000,
-  "sale_price": 5018143,
+  "sale_price": 5027400,
   "source": "sreality.cz",
   "title": "Prodej bytu 2+kk 56 m²",
   "town": "Pardubice",
-  "tx_cost": 250907,
+  "tx_cost": 251370,
   "url": "https://www.sreality.cz/detail/prodej/byt/2+kk/pardubice-zelene-predmesti-ceskova/3453186124"
  },
  "sreality-3453767756": {
@@ -30400,7 +30480,7 @@
   "active": true,
   "area_m2": 58,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -30424,16 +30504,16 @@
     4950000
    ]
   ],
-  "profit": -592506,
+  "profit": -583398,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 580000,
-  "sale_price": 5197363,
+  "sale_price": 5206950,
   "source": "sreality.cz",
   "title": "Prodej bytu 3+1 58 m²",
   "town": "Pardubice",
-  "tx_cost": 259868,
+  "tx_cost": 260348,
   "url": "https://www.sreality.cz/detail/prodej/byt/3+1/pardubice-polabiny-krickova/3467038796"
  },
  "sreality-3468664908": {
@@ -30982,7 +31062,7 @@
   "active": true,
   "area_m2": 49,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -31006,16 +31086,16 @@
     4660000
    ]
   ],
-  "profit": -978668,
+  "profit": -970974,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 490000,
-  "sale_price": 4390875,
+  "sale_price": 4398975,
   "source": "sreality.cz",
   "title": "Prodej bytu 2+kk 49 m²",
   "town": "Pardubice",
-  "tx_cost": 219544,
+  "tx_cost": 219949,
   "url": "https://www.sreality.cz/detail/prodej/byt/2+kk/pardubice-bile-predmesti-bubenikova/352657484"
  },
  "sreality-3530215500": {
@@ -31062,7 +31142,7 @@
   "active": true,
   "area_m2": 56,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -31086,16 +31166,16 @@
     4900000
    ]
   ],
-  "profit": -692764,
+  "profit": -683970,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 560000,
-  "sale_price": 5018143,
+  "sale_price": 5027400,
   "source": "sreality.cz",
   "title": "Prodej bytu 2+1 56 m²",
   "town": "Pardubice",
-  "tx_cost": 250907,
+  "tx_cost": 251370,
   "url": "https://www.sreality.cz/detail/prodej/byt/2+1/pardubice-bile-predmesti-sezemicka/3532742732"
  },
  "sreality-3539755084": {
@@ -31232,7 +31312,7 @@
   "active": true,
   "area_m2": 64,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": "k rekonstrukci",
   "confidence": "vysoká",
   "cons": [],
@@ -31259,7 +31339,7 @@
     3599000
    ]
   ],
-  "profit": 1209270,
+  "profit": 1219320,
   "pros": [
    "cena/m² o 40 % pod referencí",
    "čerstvý inzerát",
@@ -31268,11 +31348,11 @@
    "poloha v centru"
   ],
   "reno_cost": 640000,
-  "sale_price": 5735021,
+  "sale_price": 5745600,
   "source": "sreality.cz",
   "title": "Prodej bytu 2+1 64 m²",
   "town": "Pardubice",
-  "tx_cost": 286751,
+  "tx_cost": 287280,
   "url": "https://www.sreality.cz/detail/prodej/byt/2+1/pardubice-zelene-predmesti-ceskova/3551600716"
  },
  "sreality-355471436": {
@@ -31479,7 +31559,7 @@
   "active": true,
   "area_m2": 53,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -31503,16 +31583,16 @@
     5868782
    ]
   ],
-  "profit": -1886934,
+  "profit": -1878611,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 530000,
-  "sale_price": 4749314,
+  "sale_price": 4758075,
   "source": "sreality.cz",
   "title": "Prodej bytu 2+kk 53 m²",
   "town": "Pardubice",
-  "tx_cost": 237466,
+  "tx_cost": 237904,
   "url": "https://www.sreality.cz/detail/prodej/byt/2+kk/pardubice-ohrazenice-u-sportovni-skoly/3560727372"
  },
  "sreality-3563933772": {
@@ -31819,7 +31899,7 @@
   "district": "brno",
   "first_seen": "2026-12-25",
   "id": "sreality-3601510476",
-  "last_seen": "2026-12-29",
+  "last_seen": "2027-01-01",
   "location": "Zábrdovice, Brno",
   "location_key": "brno",
   "missed": 0,
@@ -32060,10 +32140,10 @@
   "district": "brno",
   "first_seen": "2026-12-25",
   "id": "sreality-362438732",
-  "last_seen": "2026-12-25",
+  "last_seen": "2027-01-01",
   "location": "Žabovřesky, Brno",
   "location_key": "brno",
-  "missed": 1,
+  "missed": 0,
   "notified": true,
   "notified_price": 9499000,
   "price_czk": 9499000,
@@ -32291,7 +32371,7 @@
   "active": true,
   "area_m2": 72,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -32323,17 +32403,17 @@
     6425000
    ]
   ],
-  "profit": -1015697,
+  "profit": -1004390,
   "pros": [
    "cena snížena o 1 %",
    "čerstvý inzerát"
   ],
   "reno_cost": 720000,
-  "sale_price": 6451898,
+  "sale_price": 6463800,
   "source": "sreality.cz",
   "title": "Prodej bytu 3+1 72 m²",
   "town": "Pardubice",
-  "tx_cost": 322595,
+  "tx_cost": 323190,
   "url": "https://www.sreality.cz/detail/prodej/byt/3+1/pardubice-polabiny-lonkova/3635789900"
  },
  "sreality-3637543756": {
@@ -32476,7 +32556,7 @@
   "active": true,
   "area_m2": 58,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -32500,16 +32580,16 @@
     4999000
    ]
   ],
-  "profit": -641506,
+  "profit": -632398,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 580000,
-  "sale_price": 5197363,
+  "sale_price": 5206950,
   "source": "sreality.cz",
   "title": "Prodej bytu 2+kk 58 m²",
   "town": "Pardubice",
-  "tx_cost": 259868,
+  "tx_cost": 260348,
   "url": "https://www.sreality.cz/detail/prodej/byt/2+kk/pardubice-zelene-predmesti-havlickova/3657683020"
  },
  "sreality-3658383436": {
@@ -32636,7 +32716,7 @@
   "active": true,
   "area_m2": 52,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -32660,24 +32740,24 @@
     4350000
    ]
   ],
-  "profit": -443281,
+  "profit": -435115,
   "pros": [
    "cena/m² o 11 % pod referencí",
    "čerstvý inzerát"
   ],
   "reno_cost": 520000,
-  "sale_price": 4659704,
+  "sale_price": 4668300,
   "source": "sreality.cz",
   "title": "Prodej bytu 2+1 52 m²",
   "town": "Pardubice",
-  "tx_cost": 232985,
+  "tx_cost": 233415,
   "url": "https://www.sreality.cz/detail/prodej/byt/2+1/pardubice-polabiny-druzstevni/3665702988"
  },
  "sreality-3666907212": {
   "active": true,
   "area_m2": 46,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -32701,24 +32781,24 @@
     3750000
    ]
   ],
-  "profit": -294056,
+  "profit": -286832,
   "pros": [
    "cena/m² o 14 % pod referencí",
    "čerstvý inzerát"
   ],
   "reno_cost": 460000,
-  "sale_price": 4122046,
+  "sale_price": 4129650,
   "source": "sreality.cz",
   "title": "Prodej bytu 1+1 46 m²",
   "town": "Pardubice",
-  "tx_cost": 206102,
+  "tx_cost": 206482,
   "url": "https://www.sreality.cz/detail/prodej/byt/1+1/pardubice-polabiny-lonkova/3666907212"
  },
  "sreality-3668181068": {
   "active": true,
   "area_m2": 72,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -32742,16 +32822,16 @@
     6490000
    ]
   ],
-  "profit": -1080697,
+  "profit": -1069390,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 720000,
-  "sale_price": 6451898,
+  "sale_price": 6463800,
   "source": "sreality.cz",
   "title": "Prodej bytu 2+1 72 m²",
   "town": "Pardubice",
-  "tx_cost": 322595,
+  "tx_cost": 323190,
   "url": "https://www.sreality.cz/detail/prodej/byt/2+1/pardubice-trnova-jozefa-gabcika/3668181068"
  },
  "sreality-3675034444": {
@@ -32798,7 +32878,7 @@
   "active": true,
   "area_m2": 77,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -32822,17 +32902,17 @@
     5990000
    ]
   ],
-  "profit": -205050,
+  "profit": -192959,
   "pros": [
    "cena/m² o 18 % pod referencí",
    "čerstvý inzerát"
   ],
   "reno_cost": 770000,
-  "sale_price": 6899947,
+  "sale_price": 6912675,
   "source": "sreality.cz",
   "title": "Prodej bytu 2+1 77 m²",
   "town": "Pardubice",
-  "tx_cost": 344997,
+  "tx_cost": 345634,
   "url": "https://www.sreality.cz/detail/prodej/byt/2+1/pardubice-ohrazenice-arbesova/3678179404"
  },
  "sreality-3678949452": {
@@ -32999,7 +33079,7 @@
   "active": true,
   "area_m2": 73,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -33023,16 +33103,16 @@
     7290000
    ]
   ],
-  "profit": -1805567,
+  "profit": -1794104,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 730000,
-  "sale_price": 6541508,
+  "sale_price": 6553575,
   "source": "sreality.cz",
   "title": "Prodej bytu 2+kk 73 m²",
   "town": "Pardubice",
-  "tx_cost": 327075,
+  "tx_cost": 327679,
   "url": "https://www.sreality.cz/detail/prodej/byt/2+kk/pardubice-zelene-predmesti-nerudova/3697614924"
  },
  "sreality-3707433036": {
@@ -33118,7 +33198,7 @@
   "active": true,
   "area_m2": 86,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -33142,16 +33222,16 @@
     9390368
    ]
   ],
-  "profit": -2929256,
+  "profit": -2915750,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 860000,
-  "sale_price": 7706434,
+  "sale_price": 7720650,
   "source": "sreality.cz",
   "title": "Prodej bytu 3+kk 86 m²",
   "town": "Pardubice",
-  "tx_cost": 385322,
+  "tx_cost": 386032,
   "url": "https://www.sreality.cz/detail/prodej/byt/3+kk/pardubice-ohrazenice-u-sportovni-skoly/3708035148"
  },
  "sreality-371019852": {
@@ -33302,7 +33382,7 @@
   "district": "brno",
   "first_seen": "2026-12-25",
   "id": "sreality-3725811788",
-  "last_seen": "2026-12-29",
+  "last_seen": "2027-01-01",
   "location": "Černá Pole, Brno",
   "location_key": "brno",
   "missed": 0,
@@ -33491,7 +33571,7 @@
   "active": true,
   "area_m2": 90,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": "neuvedeno",
   "confidence": "vysoká",
   "cons": [
@@ -33521,7 +33601,7 @@
     5590000
    ]
   ],
-  "profit": 1171629,
+  "profit": 1185762,
   "pros": [
    "cena/m² o 34 % pod referencí",
    "čerstvý inzerát",
@@ -33530,11 +33610,11 @@
    "poloha v centru"
   ],
   "reno_cost": 900000,
-  "sale_price": 8064873,
+  "sale_price": 8079750,
   "source": "sreality.cz",
   "title": "Prodej bytu 3+1 90 m²",
   "town": "Pardubice",
-  "tx_cost": 403244,
+  "tx_cost": 403988,
   "url": "https://www.sreality.cz/detail/prodej/byt/3+1/pardubice-zelene-predmesti-stankova/3737002060"
  },
  "sreality-3738918988": {
@@ -33741,7 +33821,7 @@
   "active": true,
   "area_m2": 56,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -33765,16 +33845,16 @@
     5899000
    ]
   ],
-  "profit": -1691764,
+  "profit": -1682970,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 560000,
-  "sale_price": 5018143,
+  "sale_price": 5027400,
   "source": "sreality.cz",
   "title": "Prodej bytu 3+1 56 m²",
   "town": "Pardubice",
-  "tx_cost": 250907,
+  "tx_cost": 251370,
   "url": "https://www.sreality.cz/detail/prodej/byt/3+1/pardubice-polabiny-varsavska/3754885196"
  },
  "sreality-375861324": {
@@ -33900,7 +33980,7 @@
   "active": true,
   "area_m2": 145,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": "neuvedeno",
   "confidence": "vysoká",
   "cons": [
@@ -33934,7 +34014,7 @@
     9390000
    ]
   ],
-  "profit": 1503736,
+  "profit": 1526506,
   "pros": [
    "cena/m² o 31 % pod referencí",
    "čerstvý inzerát",
@@ -33943,18 +34023,18 @@
    "cihlový dům"
   ],
   "reno_cost": 1450000,
-  "sale_price": 12993406,
+  "sale_price": 13017375,
   "source": "sreality.cz",
   "title": "Prodej bytu 4+kk 145 m²",
   "town": "Pardubice",
-  "tx_cost": 649670,
+  "tx_cost": 650869,
   "url": "https://www.sreality.cz/detail/prodej/byt/4+kk/pardubice-bile-predmesti-cechovo-nabrezi/3768176716"
  },
  "sreality-3769447244": {
   "active": true,
   "area_m2": 95,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -33979,23 +34059,23 @@
     8290000
    ]
   ],
-  "profit": -1152725,
+  "profit": -1137806,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 950000,
-  "sale_price": 8512922,
+  "sale_price": 8528625,
   "source": "sreality.cz",
   "title": "Prodej bytu 4+kk 95 m²",
   "town": "Pardubice",
-  "tx_cost": 425646,
+  "tx_cost": 426431,
   "url": "https://www.sreality.cz/detail/prodej/byt/4+kk/pardubice-zelene-predmesti-hronovicka/3769447244"
  },
  "sreality-3770220620": {
   "active": true,
   "area_m2": 30,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -34019,16 +34099,16 @@
     3450000
    ]
   ],
-  "profit": -1196124,
+  "profit": -1191412,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 300000,
-  "sale_price": 2688291,
+  "sale_price": 2693250,
   "source": "sreality.cz",
   "title": "Prodej bytu 1+kk 30 m²",
   "town": "Pardubice",
-  "tx_cost": 134415,
+  "tx_cost": 134662,
   "url": "https://www.sreality.cz/detail/prodej/byt/1+kk/pardubice-ohrazenice-trnovska/3770220620"
  },
  "sreality-3775033420": {
@@ -34116,7 +34196,7 @@
   "active": true,
   "area_m2": 66,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -34140,16 +34220,16 @@
     6882000
    ]
   ],
-  "profit": -1923472,
+  "profit": -1913108,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 660000,
-  "sale_price": 5914240,
+  "sale_price": 5925150,
   "source": "sreality.cz",
   "title": "Prodej bytu 2+kk 66 m²",
   "town": "Pardubice",
-  "tx_cost": 295712,
+  "tx_cost": 296258,
   "url": "https://www.sreality.cz/detail/prodej/byt/2+kk/pardubice-trnova-jozefa-gabcika/3785953356"
  },
  "sreality-3788263500": {
@@ -34195,7 +34275,7 @@
   "active": true,
   "area_m2": 55,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -34219,17 +34299,17 @@
     4490000
    ]
   ],
-  "profit": -357893,
+  "profit": -349256,
   "pros": [
-   "cena/m² o 13 % pod referencí",
+   "cena/m² o 14 % pod referencí",
    "čerstvý inzerát"
   ],
   "reno_cost": 550000,
-  "sale_price": 4928534,
+  "sale_price": 4937625,
   "source": "sreality.cz",
   "title": "Prodej bytu 3+1 55 m²",
   "town": "Pardubice",
-  "tx_cost": 246427,
+  "tx_cost": 246881,
   "url": "https://www.sreality.cz/detail/prodej/byt/3+1/pardubice-polabiny-belehradska/3792400460"
  },
  "sreality-3792814156": {
@@ -34328,7 +34408,7 @@
   "active": true,
   "area_m2": 46,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -34352,16 +34432,16 @@
     4550000
    ]
   ],
-  "profit": -1094056,
+  "profit": -1086832,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 460000,
-  "sale_price": 4122046,
+  "sale_price": 4129650,
   "source": "sreality.cz",
   "title": "Prodej bytu 2+kk 46 m²",
   "town": "Pardubice",
-  "tx_cost": 206102,
+  "tx_cost": 206482,
   "url": "https://www.sreality.cz/detail/prodej/byt/2+kk/pardubice-polabiny-lonkova/3798102092"
  },
  "sreality-3799490636": {
@@ -34529,7 +34609,7 @@
   "active": true,
   "area_m2": 101,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -34554,16 +34634,16 @@
     11990000
    ]
   ],
-  "profit": -4401949,
+  "profit": -4386089,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 1010000,
-  "sale_price": 9050580,
+  "sale_price": 9067275,
   "source": "sreality.cz",
   "title": "Prodej bytu 4+kk 101 m²",
   "town": "Pardubice",
-  "tx_cost": 452529,
+  "tx_cost": 453364,
   "url": "https://www.sreality.cz/detail/prodej/byt/4+kk/pardubice-polabiny-labsky-palouk/3819696204"
  },
  "sreality-3827261516": {
@@ -34743,7 +34823,7 @@
   "active": true,
   "area_m2": 120,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -34768,16 +34848,16 @@
     10549000
    ]
   ],
-  "profit": -1533494,
+  "profit": -1514650,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 1200000,
-  "sale_price": 10753164,
+  "sale_price": 10773000,
   "source": "sreality.cz",
   "title": "Prodej bytu 4+kk 120 m²",
   "town": "Pardubice",
-  "tx_cost": 537658,
+  "tx_cost": 538650,
   "url": "https://www.sreality.cz/detail/prodej/byt/4+kk/pardubice-trnova-jozefa-gabcika/3836285004"
  },
  "sreality-3840331852": {
@@ -34794,7 +34874,7 @@
   "district": "brno",
   "first_seen": "2026-12-25",
   "id": "sreality-3840331852",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "location": "Žabovřesky, Brno",
   "location_key": "brno",
   "missed": 0,
@@ -34824,7 +34904,7 @@
   "active": true,
   "area_m2": 50,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -34848,16 +34928,16 @@
     4550000
    ]
   ],
-  "profit": -793539,
+  "profit": -785688,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 500000,
-  "sale_price": 4480485,
+  "sale_price": 4488750,
   "source": "sreality.cz",
   "title": "Prodej bytu 2+1 50 m²",
   "town": "Pardubice",
-  "tx_cost": 224024,
+  "tx_cost": 224438,
   "url": "https://www.sreality.cz/detail/prodej/byt/2+1/pardubice-bile-predmesti-ke-kamenci/3842797644"
  },
  "sreality-3868209228": {
@@ -35367,7 +35447,7 @@
   "district": "brno",
   "first_seen": "2026-12-25",
   "id": "sreality-3886723148",
-  "last_seen": "2026-12-29",
+  "last_seen": "2027-01-01",
   "location": "Zábrdovice, Brno",
   "location_key": "brno",
   "missed": 0,
@@ -35397,7 +35477,7 @@
   "active": true,
   "area_m2": 51,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -35421,16 +35501,16 @@
     6381000
    ]
   ],
-  "profit": -2549410,
+  "profit": -2541401,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 510000,
-  "sale_price": 4570095,
+  "sale_price": 4578525,
   "source": "sreality.cz",
   "title": "Prodej bytu 2+kk 51 m²",
   "town": "Pardubice",
-  "tx_cost": 228505,
+  "tx_cost": 228926,
   "url": "https://www.sreality.cz/detail/prodej/byt/2+kk/pardubice-zelene-predmesti-na-spravedlnosti/3889762380"
  },
  "sreality-3900272716": {
@@ -35598,7 +35678,7 @@
   "active": true,
   "area_m2": 72,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -35622,17 +35702,17 @@
     5490000
    ]
   ],
-  "profit": -80697,
+  "profit": -69390,
   "pros": [
    "cena/m² o 19 % pod referencí",
    "čerstvý inzerát"
   ],
   "reno_cost": 720000,
-  "sale_price": 6451898,
+  "sale_price": 6463800,
   "source": "sreality.cz",
   "title": "Prodej bytu 3+1 72 m²",
   "town": "Pardubice",
-  "tx_cost": 322595,
+  "tx_cost": 323190,
   "url": "https://www.sreality.cz/detail/prodej/byt/3+1/pardubice-zelene-predmesti-jiriho-z-podebrad/3912171596"
  },
  "sreality-39133260": {
@@ -35722,7 +35802,7 @@
   "active": true,
   "area_m2": 68,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -35746,16 +35826,16 @@
     6380000
    ]
   ],
-  "profit": -1271213,
+  "profit": -1260535,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 680000,
-  "sale_price": 6093460,
+  "sale_price": 6104700,
   "source": "sreality.cz",
   "title": "Prodej bytu 3+kk 68 m²",
   "town": "Pardubice",
-  "tx_cost": 304673,
+  "tx_cost": 305235,
   "url": "https://www.sreality.cz/detail/prodej/byt/3+kk/pardubice-polabiny-lidicka/3937169484"
  },
  "sreality-3940577356": {
@@ -36082,7 +36162,7 @@
   "active": true,
   "area_m2": 68,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -36106,17 +36186,17 @@
     5300000
    ]
   ],
-  "profit": -191213,
+  "profit": -180535,
   "pros": [
-   "cena/m² o 17 % pod referencí",
+   "cena/m² o 18 % pod referencí",
    "čerstvý inzerát"
   ],
   "reno_cost": 680000,
-  "sale_price": 6093460,
+  "sale_price": 6104700,
   "source": "sreality.cz",
   "title": "Prodej bytu 3+1 68 m²",
   "town": "Pardubice",
-  "tx_cost": 304673,
+  "tx_cost": 305235,
   "url": "https://www.sreality.cz/detail/prodej/byt/3+1/pardubice-polabiny-kpt-bartose/3954995276"
  },
  "sreality-3955437644": {
@@ -36250,7 +36330,7 @@
   "active": true,
   "area_m2": 64,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -36274,16 +36354,16 @@
     5890000
    ]
   ],
-  "profit": -1081730,
+  "profit": -1071680,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 640000,
-  "sale_price": 5735021,
+  "sale_price": 5745600,
   "source": "sreality.cz",
   "title": "Prodej bytu 3+1 64 m²",
   "town": "Pardubice",
-  "tx_cost": 286751,
+  "tx_cost": 287280,
   "url": "https://www.sreality.cz/detail/prodej/byt/3+1/pardubice-studanka-bartonova/3971817548"
  },
  "sreality-3973963852": {
@@ -36541,7 +36621,7 @@
   "active": true,
   "area_m2": 36,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -36565,16 +36645,16 @@
     3699000
    ]
   ],
-  "profit": -994348,
+  "profit": -988695,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 360000,
-  "sale_price": 3225949,
+  "sale_price": 3231900,
   "source": "sreality.cz",
   "title": "Prodej bytu 1+kk 36 m²",
   "town": "Pardubice",
-  "tx_cost": 161297,
+  "tx_cost": 161595,
   "url": "https://www.sreality.cz/detail/prodej/byt/1+kk/pardubice-polabiny-lidicka/399519820"
  },
  "sreality-4001948492": {
@@ -37349,7 +37429,7 @@
   "active": true,
   "area_m2": 56,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -37373,17 +37453,17 @@
     4350000
    ]
   ],
-  "profit": -142764,
+  "profit": -133970,
   "pros": [
    "cena/m² o 18 % pod referencí",
    "čerstvý inzerát"
   ],
   "reno_cost": 560000,
-  "sale_price": 5018143,
+  "sale_price": 5027400,
   "source": "sreality.cz",
   "title": "Prodej bytu 3+1 56 m²",
   "town": "Pardubice",
-  "tx_cost": 250907,
+  "tx_cost": 251370,
   "url": "https://www.sreality.cz/detail/prodej/byt/3+1/pardubice-polabiny-nova/4051837004"
  },
  "sreality-4059480140": {
@@ -37872,7 +37952,7 @@
   "active": true,
   "area_m2": 96,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": "neuvedeno",
   "confidence": "vysoká",
   "cons": [
@@ -37904,7 +37984,7 @@
     6590000
    ]
   ],
-  "profit": 622405,
+  "profit": 637480,
   "pros": [
    "cena/m² o 27 % pod referencí",
    "čerstvý inzerát",
@@ -37914,11 +37994,11 @@
    "poloha v centru"
   ],
   "reno_cost": 960000,
-  "sale_price": 8602531,
+  "sale_price": 8618400,
   "source": "sreality.cz",
   "title": "Prodej bytu 3+1 96 m²",
   "town": "Pardubice",
-  "tx_cost": 430127,
+  "tx_cost": 430920,
   "url": "https://www.sreality.cz/detail/prodej/byt/3+1/pardubice-bile-predmesti-polska/4093771852"
  },
  "sreality-4106625868": {
@@ -38220,7 +38300,7 @@
   "active": true,
   "area_m2": 75,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": "k rekonstrukci",
   "confidence": "vysoká",
   "cons": [
@@ -38253,9 +38333,9 @@
     4990000
    ]
   ],
-  "profit": 644691,
+  "profit": 656469,
   "pros": [
-   "cena/m² o 29 % pod referencí",
+   "cena/m² o 30 % pod referencí",
    "čerstvý inzerát",
    "inzerát zmiňuje rekonstrukci/původní stav",
    "lodžie",
@@ -38264,11 +38344,11 @@
    "poloha v centru"
   ],
   "reno_cost": 750000,
-  "sale_price": 6720728,
+  "sale_price": 6733125,
   "source": "sreality.cz",
   "title": "Prodej bytu 3+1 75 m²",
   "town": "Pardubice",
-  "tx_cost": 336036,
+  "tx_cost": 336656,
   "url": "https://www.sreality.cz/detail/prodej/byt/3+1/pardubice-ohrazenice-mrstiku/4124258380"
  },
  "sreality-4132261964": {
@@ -38354,7 +38434,7 @@
   "active": true,
   "area_m2": 71,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -38378,16 +38458,16 @@
     6495000
    ]
   ],
-  "profit": -1160826,
+  "profit": -1149676,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 710000,
-  "sale_price": 6362289,
+  "sale_price": 6374025,
   "source": "sreality.cz",
   "title": "Prodej bytu 3+1 71 m²",
   "town": "Pardubice",
-  "tx_cost": 318114,
+  "tx_cost": 318701,
   "url": "https://www.sreality.cz/detail/prodej/byt/3+1/pardubice-zelene-predmesti-jirankova/4144300108"
  },
  "sreality-4145659980": {
@@ -38729,7 +38809,7 @@
   "active": true,
   "area_m2": 53,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -38753,16 +38833,16 @@
     6583000
    ]
   ],
-  "profit": -2601152,
+  "profit": -2592829,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 530000,
-  "sale_price": 4749314,
+  "sale_price": 4758075,
   "source": "sreality.cz",
   "title": "Prodej bytu 2+kk 53 m²",
   "town": "Pardubice",
-  "tx_cost": 237466,
+  "tx_cost": 237904,
   "url": "https://www.sreality.cz/detail/prodej/byt/2+kk/pardubice-bile-predmesti-strossova/4162016076"
  },
  "sreality-4164776012": {
@@ -38850,7 +38930,7 @@
   "active": true,
   "area_m2": 79,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": "neuvedeno",
   "confidence": "vysoká",
   "cons": [
@@ -38882,7 +38962,7 @@
     4990000
    ]
   ],
-  "profit": 945208,
+  "profit": 957614,
   "pros": [
    "cena/m² o 33 % pod referencí",
    "čerstvý inzerát",
@@ -38893,11 +38973,11 @@
    "poloha v centru"
   ],
   "reno_cost": 790000,
-  "sale_price": 7079166,
+  "sale_price": 7092225,
   "source": "sreality.cz",
   "title": "Prodej bytu 3+kk 79 m²",
   "town": "Pardubice",
-  "tx_cost": 353958,
+  "tx_cost": 354611,
   "url": "https://www.sreality.cz/detail/prodej/byt/3+kk/pardubice-ohrazenice-semtinska/4170178636"
  },
  "sreality-4172042316": {
@@ -38944,7 +39024,7 @@
   "active": true,
   "area_m2": 37,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -38968,23 +39048,23 @@
     4100000
    ]
   ],
-  "profit": -1320219,
+  "profit": -1314409,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 370000,
-  "sale_price": 3315559,
+  "sale_price": 3321675,
   "source": "sreality.cz",
   "title": "Prodej bytu 1+1 37 m²",
   "town": "Pardubice",
-  "tx_cost": 165778,
+  "tx_cost": 166084,
   "url": "https://www.sreality.cz/detail/prodej/byt/1+1/pardubice-zelene-predmesti-devotyho/4175093836"
  },
  "sreality-4179427404": {
   "active": true,
   "area_m2": 49,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -39008,23 +39088,23 @@
     6499000
    ]
   ],
-  "profit": -2817668,
+  "profit": -2809974,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 490000,
-  "sale_price": 4390875,
+  "sale_price": 4398975,
   "source": "sreality.cz",
   "title": "Prodej bytu 2+kk 49 m²",
   "town": "Pardubice",
-  "tx_cost": 219544,
+  "tx_cost": 219949,
   "url": "https://www.sreality.cz/detail/prodej/byt/2+kk/pardubice-ohrazenice-u-sportovni-skoly/4179427404"
  },
  "sreality-4187902028": {
   "active": true,
   "area_m2": 54,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -39047,23 +39127,23 @@
     4890000
    ]
   ],
-  "profit": -833022,
+  "profit": -824542,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 540000,
-  "sale_price": 4838924,
+  "sale_price": 4847850,
   "source": "sreality.cz",
   "title": "Prodej bytu 2+1 54 m²",
   "town": "Pardubice",
-  "tx_cost": 241946,
+  "tx_cost": 242392,
   "url": "https://www.sreality.cz/detail/prodej/byt/2+1/pardubice-zelene-predmesti-k-blahobytu/4187902028"
  },
  "sreality-4190314572": {
   "active": true,
   "area_m2": 87,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -39087,16 +39167,16 @@
     8700000
    ]
   ],
-  "profit": -2163758,
+  "profit": -2150096,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 870000,
-  "sale_price": 7796044,
+  "sale_price": 7810425,
   "source": "sreality.cz",
   "title": "Prodej bytu 5+1 87 m²",
   "town": "Pardubice",
-  "tx_cost": 389802,
+  "tx_cost": 390521,
   "url": "https://www.sreality.cz/detail/prodej/byt/5+1/pardubice-studanka-erno-kostala/4190314572"
  },
  "sreality-4195807308": {
@@ -39160,7 +39240,7 @@
   "active": true,
   "area_m2": 55,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -39184,16 +39264,16 @@
     5500000
    ]
   ],
-  "profit": -1367893,
+  "profit": -1359256,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 550000,
-  "sale_price": 4928534,
+  "sale_price": 4937625,
   "source": "sreality.cz",
   "title": "Prodej bytu 2+kk 55 m²",
   "town": "Pardubice",
-  "tx_cost": 246427,
+  "tx_cost": 246881,
   "url": "https://www.sreality.cz/detail/prodej/byt/2+kk/pardubice-svitkov-dubova/4205772876"
  },
  "sreality-4206067788": {
@@ -39320,7 +39400,7 @@
   "active": true,
   "area_m2": 35,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -39344,16 +39424,16 @@
     3640000
    ]
   ],
-  "profit": -1010477,
+  "profit": -1004981,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 350000,
-  "sale_price": 3136340,
+  "sale_price": 3142125,
   "source": "sreality.cz",
   "title": "Prodej bytu 1+kk 35 m²",
   "town": "Pardubice",
-  "tx_cost": 156817,
+  "tx_cost": 157106,
   "url": "https://www.sreality.cz/detail/prodej/byt/1+kk/pardubice-polabiny-kosmonautu/4211896396"
  },
  "sreality-421220428": {
@@ -39679,7 +39759,7 @@
   "active": true,
   "area_m2": 36,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -39703,16 +39783,16 @@
     4749000
    ]
   ],
-  "profit": -2044348,
+  "profit": -2038695,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 360000,
-  "sale_price": 3225949,
+  "sale_price": 3231900,
   "source": "sreality.cz",
   "title": "Prodej bytu 1+kk 36 m²",
   "town": "Pardubice",
-  "tx_cost": 161297,
+  "tx_cost": 161595,
   "url": "https://www.sreality.cz/detail/prodej/byt/1+kk/pardubice-jiraskova/4238348364"
  },
  "sreality-4241117260": {
@@ -39889,7 +39969,7 @@
   "district": "hradec-kralove",
   "first_seen": "2026-12-25",
   "id": "sreality-4248707148",
-  "last_seen": "2026-12-29",
+  "last_seen": "2027-01-01",
   "location": "Třebeš, Hradec Králové",
   "location_key": "hradec-kralove",
   "missed": 0,
@@ -40082,7 +40162,7 @@
   "active": true,
   "area_m2": 72,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -40106,16 +40186,16 @@
     6490000
    ]
   ],
-  "profit": -1080697,
+  "profit": -1069390,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 720000,
-  "sale_price": 6451898,
+  "sale_price": 6463800,
   "source": "sreality.cz",
   "title": "Prodej bytu 3+kk 72 m²",
   "town": "Pardubice",
-  "tx_cost": 322595,
+  "tx_cost": 323190,
   "url": "https://www.sreality.cz/detail/prodej/byt/3+kk/pardubice-zelene-predmesti-karla-iv/4261220428"
  },
  "sreality-4263800908": {
@@ -40203,7 +40283,7 @@
   "active": true,
   "area_m2": 36,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -40227,16 +40307,16 @@
     3740000
    ]
   ],
-  "profit": -1035348,
+  "profit": -1029695,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 360000,
-  "sale_price": 3225949,
+  "sale_price": 3231900,
   "source": "sreality.cz",
   "title": "Prodej bytu 1+kk 36 m²",
   "town": "Pardubice",
-  "tx_cost": 161297,
+  "tx_cost": 161595,
   "url": "https://www.sreality.cz/detail/prodej/byt/1+kk/pardubice-polabiny-kpt-bartose/42741836"
  },
  "sreality-4276125772": {
@@ -40292,7 +40372,7 @@
   "active": true,
   "area_m2": 62,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -40316,16 +40396,16 @@
     6280000
    ]
   ],
-  "profit": -1621989,
+  "profit": -1612252,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 620000,
-  "sale_price": 5555801,
+  "sale_price": 5566050,
   "source": "sreality.cz",
   "title": "Prodej bytu 3+kk 62 m²",
   "town": "Pardubice",
-  "tx_cost": 277790,
+  "tx_cost": 278302,
   "url": "https://www.sreality.cz/detail/prodej/byt/3+kk/pardubice-polabiny-ohrazenicka/4279701580"
  },
  "sreality-428302412": {
@@ -40939,7 +41019,7 @@
   "active": true,
   "area_m2": 83,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -40963,16 +41043,16 @@
     7980000
    ]
   ],
-  "profit": -1744275,
+  "profit": -1731241,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 830000,
-  "sale_price": 7437605,
+  "sale_price": 7451325,
   "source": "sreality.cz",
   "title": "Prodej bytu 3+1 83 m²",
   "town": "Pardubice",
-  "tx_cost": 371880,
+  "tx_cost": 372566,
   "url": "https://www.sreality.cz/detail/prodej/byt/3+1/pardubice-zelene-predmesti-palackeho-trida/457273420"
  },
  "sreality-457924684": {
@@ -41019,7 +41099,7 @@
   "active": true,
   "area_m2": 73,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -41043,16 +41123,16 @@
     6300000
    ]
   ],
-  "profit": -815567,
+  "profit": -804104,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 730000,
-  "sale_price": 6541508,
+  "sale_price": 6553575,
   "source": "sreality.cz",
   "title": "Prodej bytu 3+kk 73 m²",
   "town": "Pardubice",
-  "tx_cost": 327075,
+  "tx_cost": 327679,
   "url": "https://www.sreality.cz/detail/prodej/byt/3+kk/pardubice-zelene-predmesti-jiraskova/460349516"
  },
  "sreality-470437964": {
@@ -41265,7 +41345,7 @@
   "active": true,
   "area_m2": 38,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -41289,16 +41369,16 @@
     4840000
    ]
   ],
-  "profit": -1985090,
+  "profit": -1979122,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 380000,
-  "sale_price": 3405169,
+  "sale_price": 3411450,
   "source": "sreality.cz",
   "title": "Prodej bytu 1+1 38 m²",
   "town": "Pardubice",
-  "tx_cost": 170258,
+  "tx_cost": 170572,
   "url": "https://www.sreality.cz/detail/prodej/byt/1+1/pardubice-studanka-erno-kostala/488644684"
  },
  "sreality-488988748": {
@@ -41386,7 +41466,7 @@
   "active": true,
   "area_m2": 32,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -41410,16 +41490,16 @@
     3597000
    ]
   ],
-  "profit": -1192865,
+  "profit": -1187840,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 320000,
-  "sale_price": 2867510,
+  "sale_price": 2872800,
   "source": "sreality.cz",
   "title": "Prodej bytu 2+kk 32 m²",
   "town": "Pardubice",
-  "tx_cost": 143376,
+  "tx_cost": 143640,
   "url": "https://www.sreality.cz/detail/prodej/byt/2+kk/pardubice-polabiny-druzby/499146828"
  },
  "sreality-512802892": {
@@ -41465,7 +41545,7 @@
   "active": true,
   "area_m2": 64,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -41489,17 +41569,17 @@
     5400000
    ]
   ],
-  "profit": -591730,
+  "profit": -581680,
   "pros": [
    "cena/m² o 11 % pod referencí",
    "čerstvý inzerát"
   ],
   "reno_cost": 640000,
-  "sale_price": 5735021,
+  "sale_price": 5745600,
   "source": "sreality.cz",
   "title": "Prodej bytu 2+1 64 m²",
   "town": "Pardubice",
-  "tx_cost": 286751,
+  "tx_cost": 287280,
   "url": "https://www.sreality.cz/detail/prodej/byt/2+1/pardubice-pardubice-stare-mesto-na-trisle/514285644"
  },
  "sreality-516051788": {
@@ -41546,7 +41626,7 @@
   "active": true,
   "area_m2": 49,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -41570,16 +41650,16 @@
     5490000
    ]
   ],
-  "profit": -1808668,
+  "profit": -1800974,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 490000,
-  "sale_price": 4390875,
+  "sale_price": 4398975,
   "source": "sreality.cz",
   "title": "Prodej bytu 2+1 49 m²",
   "town": "Pardubice",
-  "tx_cost": 219544,
+  "tx_cost": 219949,
   "url": "https://www.sreality.cz/detail/prodej/byt/2+1/pardubice-zelene-predmesti-wolkerova/516575308"
  },
  "sreality-519774284": {
@@ -42110,7 +42190,7 @@
   "active": true,
   "area_m2": 114,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -42135,16 +42215,16 @@
     11490000
    ]
   ],
-  "profit": -2925269,
+  "profit": -2907368,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 1140000,
-  "sale_price": 10215506,
+  "sale_price": 10234350,
   "source": "sreality.cz",
   "title": "Prodej bytu 4+kk 114 m²",
   "town": "Pardubice",
-  "tx_cost": 510775,
+  "tx_cost": 511718,
   "url": "https://www.sreality.cz/detail/prodej/byt/4+kk/pardubice-bile-predmesti-husova/565518412"
  },
  "sreality-567742540": {
@@ -42392,7 +42472,7 @@
   "active": true,
   "area_m2": 151,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -42417,16 +42497,16 @@
     18766000
    ]
   ],
-  "profit": -7421489,
+  "profit": -7397776,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 1510000,
-  "sale_price": 13531065,
+  "sale_price": 13556025,
   "source": "sreality.cz",
   "title": "Prodej bytu 4+kk 151 m²",
   "town": "Pardubice",
-  "tx_cost": 676553,
+  "tx_cost": 677801,
   "url": "https://www.sreality.cz/detail/prodej/byt/4+kk/pardubice-bile-predmesti-strossova/608588364"
  },
  "sreality-616247372": {
@@ -42593,7 +42673,7 @@
   "active": true,
   "area_m2": 64,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -42617,16 +42697,16 @@
     7199000
    ]
   ],
-  "profit": -2390730,
+  "profit": -2380680,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 640000,
-  "sale_price": 5735021,
+  "sale_price": 5745600,
   "source": "sreality.cz",
   "title": "Prodej bytu 2+kk 64 m²",
   "town": "Pardubice",
-  "tx_cost": 286751,
+  "tx_cost": 287280,
   "url": "https://www.sreality.cz/detail/prodej/byt/2+kk/pardubice-zelene-predmesti-rokycanova/636112972"
  },
  "sreality-636825676": {
@@ -43394,7 +43474,7 @@
   "active": true,
   "area_m2": 71,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -43418,16 +43498,16 @@
     7546000
    ]
   ],
-  "profit": -2211826,
+  "profit": -2200676,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 710000,
-  "sale_price": 6362289,
+  "sale_price": 6374025,
   "source": "sreality.cz",
   "title": "Prodej bytu 3+kk 71 m²",
   "town": "Pardubice",
-  "tx_cost": 318114,
+  "tx_cost": 318701,
   "url": "https://www.sreality.cz/detail/prodej/byt/3+kk/pardubice-trnova-jozefa-gabcika/679800908"
  },
  "sreality-680202316": {
@@ -43723,7 +43803,7 @@
   "district": "brno",
   "first_seen": "2026-12-25",
   "id": "sreality-690454604",
-  "last_seen": "2026-12-30",
+  "last_seen": "2027-01-01",
   "location": "Staré Brno, Brno",
   "location_key": "brno",
   "missed": 0,
@@ -43833,7 +43913,7 @@
   "active": true,
   "area_m2": 101,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -43858,17 +43938,17 @@
     8090000
    ]
   ],
-  "profit": -501949,
+  "profit": -486089,
   "pros": [
    "cena/m² o 15 % pod referencí",
    "čerstvý inzerát"
   ],
   "reno_cost": 1010000,
-  "sale_price": 9050580,
+  "sale_price": 9067275,
   "source": "sreality.cz",
   "title": "Prodej bytu 3+kk 101 m²",
   "town": "Pardubice",
-  "tx_cost": 452529,
+  "tx_cost": 453364,
   "url": "https://www.sreality.cz/detail/prodej/byt/3+kk/pardubice-zelene-predmesti-namesti-cs-legii/711479372"
  },
  "sreality-714002508": {
@@ -43994,7 +44074,7 @@
   "active": true,
   "area_m2": 92,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -44019,16 +44099,16 @@
     8999000
    ]
   ],
-  "profit": -2087112,
+  "profit": -2072665,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 920000,
-  "sale_price": 8244092,
+  "sale_price": 8259300,
   "source": "sreality.cz",
   "title": "Prodej bytu 2+kk 92 m²",
   "town": "Pardubice",
-  "tx_cost": 412205,
+  "tx_cost": 412965,
   "url": "https://www.sreality.cz/detail/prodej/byt/2+kk/pardubice-zelene-predmesti-jiraskova/725549900"
  },
  "sreality-727060556": {
@@ -44655,7 +44735,7 @@
   "active": true,
   "area_m2": 76,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -44679,24 +44759,24 @@
     5850000
    ]
   ],
-  "profit": -140180,
+  "profit": -128245,
   "pros": [
-   "cena/m² o 18 % pod referencí",
+   "cena/m² o 19 % pod referencí",
    "čerstvý inzerát"
   ],
   "reno_cost": 760000,
-  "sale_price": 6810337,
+  "sale_price": 6822900,
   "source": "sreality.cz",
   "title": "Prodej bytu 2+1 76 m²",
   "town": "Pardubice",
-  "tx_cost": 340517,
+  "tx_cost": 341145,
   "url": "https://www.sreality.cz/detail/prodej/byt/2+1/pardubice-polabiny-lonkova/806654028"
  },
  "sreality-819142732": {
   "active": true,
   "area_m2": 54,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -44720,17 +44800,17 @@
     4150000
    ]
   ],
-  "profit": -93022,
+  "profit": -84542,
   "pros": [
    "cena/m² o 19 % pod referencí",
    "čerstvý inzerát"
   ],
   "reno_cost": 540000,
-  "sale_price": 4838924,
+  "sale_price": 4847850,
   "source": "sreality.cz",
   "title": "Prodej bytu 2+1 54 m²",
   "town": "Pardubice",
-  "tx_cost": 241946,
+  "tx_cost": 242392,
   "url": "https://www.sreality.cz/detail/prodej/byt/2+1/pardubice-zelene-predmesti-pichlova/819142732"
  },
  "sreality-820510796": {
@@ -44783,7 +44863,7 @@
   "active": true,
   "area_m2": 28,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -44807,16 +44887,16 @@
     3930000
    ]
   ],
-  "profit": -1826382,
+  "profit": -1821985,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 280000,
-  "sale_price": 2509072,
+  "sale_price": 2513700,
   "source": "sreality.cz",
   "title": "Prodej bytu 1+kk 28 m²",
   "town": "Pardubice",
-  "tx_cost": 125454,
+  "tx_cost": 125685,
   "url": "https://www.sreality.cz/detail/prodej/byt/1+kk/pardubice-studanka-lidmily-male/820994124"
  },
  "sreality-821846092": {
@@ -44902,7 +44982,7 @@
   "active": true,
   "area_m2": 78,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -44926,17 +45006,17 @@
     5790000
    ]
   ],
-  "profit": 70079,
+  "profit": 82328,
   "pros": [
    "cena/m² o 21 % pod referencí",
    "čerstvý inzerát"
   ],
   "reno_cost": 780000,
-  "sale_price": 6989557,
+  "sale_price": 7002450,
   "source": "sreality.cz",
   "title": "Prodej bytu 3+kk 78 m²",
   "town": "Pardubice",
-  "tx_cost": 349478,
+  "tx_cost": 350122,
   "url": "https://www.sreality.cz/detail/prodej/byt/3+kk/pardubice-zelene-predmesti-zborovske-namesti/824508492"
  },
  "sreality-826015820": {
@@ -45117,7 +45197,7 @@
   "active": true,
   "area_m2": 35,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -45141,16 +45221,16 @@
     4990000
    ]
   ],
-  "profit": -2360477,
+  "profit": -2354981,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 350000,
-  "sale_price": 3136340,
+  "sale_price": 3142125,
   "source": "sreality.cz",
   "title": "Prodej bytu 1+kk 35 m²",
   "town": "Pardubice",
-  "tx_cost": 156817,
+  "tx_cost": 157106,
   "url": "https://www.sreality.cz/detail/prodej/byt/1+kk/pardubice-zelene-predmesti-nabrezi-zavodu-miru/840724556"
  },
  "sreality-842756172": {
@@ -45237,7 +45317,7 @@
   "active": true,
   "area_m2": 74,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -45261,16 +45341,16 @@
     6450000
    ]
   ],
-  "profit": -890438,
+  "profit": -878818,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 740000,
-  "sale_price": 6631118,
+  "sale_price": 6643350,
   "source": "sreality.cz",
   "title": "Prodej bytu 3+1 74 m²",
   "town": "Pardubice",
-  "tx_cost": 331556,
+  "tx_cost": 332168,
   "url": "https://www.sreality.cz/detail/prodej/byt/3+1/pardubice-studanka-bartonova/852557900"
  },
  "sreality-854462540": {
@@ -45368,7 +45448,7 @@
   "active": true,
   "area_m2": 95,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -45393,23 +45473,23 @@
     8690000
    ]
   ],
-  "profit": -1552725,
+  "profit": -1537806,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 950000,
-  "sale_price": 8512922,
+  "sale_price": 8528625,
   "source": "sreality.cz",
   "title": "Prodej bytu 3+kk 95 m²",
   "town": "Pardubice",
-  "tx_cost": 425646,
+  "tx_cost": 426431,
   "url": "https://www.sreality.cz/detail/prodej/byt/3+kk/pardubice-zelene-predmesti-palackeho-trida/854815564"
  },
  "sreality-855248972": {
   "active": true,
   "area_m2": 67,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -45433,16 +45513,16 @@
     7753428
    ]
   ],
-  "profit": -2719771,
+  "profit": -2709249,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 670000,
-  "sale_price": 6003850,
+  "sale_price": 6014925,
   "source": "sreality.cz",
   "title": "Prodej bytu 2+kk 67 m²",
   "town": "Pardubice",
-  "tx_cost": 300192,
+  "tx_cost": 300746,
   "url": "https://www.sreality.cz/detail/prodej/byt/2+kk/pardubice-ohrazenice-u-sportovni-skoly/855248972"
  },
  "sreality-861167692": {
@@ -45664,7 +45744,7 @@
   "active": true,
   "area_m2": 55,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -45688,23 +45768,23 @@
     4799000
    ]
   ],
-  "profit": -666893,
+  "profit": -658256,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 550000,
-  "sale_price": 4928534,
+  "sale_price": 4937625,
   "source": "sreality.cz",
   "title": "Prodej bytu 2+kk 55 m²",
   "town": "Pardubice",
-  "tx_cost": 246427,
+  "tx_cost": 246881,
   "url": "https://www.sreality.cz/detail/prodej/byt/2+kk/pardubice-zelene-predmesti-s-k-neumanna/874205260"
  },
  "sreality-874975308": {
   "active": true,
   "area_m2": 43,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -45728,23 +45808,23 @@
     4000000
    ]
   ],
-  "profit": -769444,
+  "profit": -762691,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 430000,
-  "sale_price": 3853217,
+  "sale_price": 3860325,
   "source": "sreality.cz",
   "title": "Prodej bytu 2+1 43 m²",
   "town": "Pardubice",
-  "tx_cost": 192661,
+  "tx_cost": 193016,
   "url": "https://www.sreality.cz/detail/prodej/byt/2+1/pardubice-zelene-predmesti-drazkovicka/874975308"
  },
  "sreality-879349836": {
   "active": true,
   "area_m2": 58,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -45768,23 +45848,23 @@
     5490000
    ]
   ],
-  "profit": -1132506,
+  "profit": -1123398,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 580000,
-  "sale_price": 5197363,
+  "sale_price": 5206950,
   "source": "sreality.cz",
   "title": "Prodej bytu 3+1 58 m²",
   "town": "Pardubice",
-  "tx_cost": 259868,
+  "tx_cost": 260348,
   "url": "https://www.sreality.cz/detail/prodej/byt/3+1/pardubice-polabiny-belehradska/879349836"
  },
  "sreality-882126924": {
   "active": true,
   "area_m2": 68,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -45808,17 +45888,17 @@
     4750000
    ]
   ],
-  "profit": 358787,
+  "profit": 369465,
   "pros": [
    "cena/m² o 26 % pod referencí",
    "čerstvý inzerát"
   ],
   "reno_cost": 680000,
-  "sale_price": 6093460,
+  "sale_price": 6104700,
   "source": "sreality.cz",
   "title": "Prodej bytu 2+kk 68 m²",
   "town": "Pardubice",
-  "tx_cost": 304673,
+  "tx_cost": 305235,
   "url": "https://www.sreality.cz/detail/prodej/byt/2+kk/pardubice-zelene-predmesti-jana-palacha/882126924"
  },
  "sreality-883601484": {
@@ -45986,7 +46066,7 @@
   "active": true,
   "area_m2": 57,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -46010,16 +46090,16 @@
     5870000
    ]
   ],
-  "profit": -1587635,
+  "profit": -1578684,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 570000,
-  "sale_price": 5107753,
+  "sale_price": 5117175,
   "source": "sreality.cz",
   "title": "Prodej bytu 3+1 57 m²",
   "town": "Pardubice",
-  "tx_cost": 255388,
+  "tx_cost": 255859,
   "url": "https://www.sreality.cz/detail/prodej/byt/3+1/pardubice-polabiny-prodlouzena/901677132"
  },
  "sreality-902496332": {
@@ -46361,7 +46441,7 @@
   "active": true,
   "area_m2": 55,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -46385,16 +46465,16 @@
     5990000
    ]
   ],
-  "profit": -1857893,
+  "profit": -1849256,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 550000,
-  "sale_price": 4928534,
+  "sale_price": 4937625,
   "source": "sreality.cz",
   "title": "Prodej bytu 2+kk 55 m²",
   "town": "Pardubice",
-  "tx_cost": 246427,
+  "tx_cost": 246881,
   "url": "https://www.sreality.cz/detail/prodej/byt/2+kk/pardubice-bile-predmesti-husova/928804940"
  },
  "sreality-934634316": {
@@ -46768,7 +46848,7 @@
   "active": true,
   "area_m2": 31,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -46792,23 +46872,23 @@
     4160000
    ]
   ],
-  "profit": -1830994,
+  "profit": -1826126,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 310000,
-  "sale_price": 2777901,
+  "sale_price": 2783025,
   "source": "sreality.cz",
   "title": "Prodej bytu 1+kk 31 m²",
   "town": "Pardubice",
-  "tx_cost": 138895,
+  "tx_cost": 139151,
   "url": "https://www.sreality.cz/detail/prodej/byt/1+kk/pardubice-trnova-josefa-bublika/971247692"
  },
  "sreality-97935436": {
   "active": true,
   "area_m2": 73,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -46832,16 +46912,16 @@
     6770000
    ]
   ],
-  "profit": -1285567,
+  "profit": -1274104,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 730000,
-  "sale_price": 6541508,
+  "sale_price": 6553575,
   "source": "sreality.cz",
   "title": "Prodej bytu 3+1 73 m²",
   "town": "Pardubice",
-  "tx_cost": 327075,
+  "tx_cost": 327679,
   "url": "https://www.sreality.cz/detail/prodej/byt/3+1/pardubice-bile-predmesti-na-drazce/97935436"
  },
  "sreality-981270604": {
@@ -47008,7 +47088,7 @@
   "active": true,
   "area_m2": 67,
   "arv_level": "město",
-  "arv_ppm": 94326,
+  "arv_ppm": 94500,
   "condition": null,
   "confidence": "vysoká",
   "cons": [
@@ -47032,16 +47112,16 @@
     6150000
    ]
   ],
-  "profit": -1116343,
+  "profit": -1105821,
   "pros": [
    "čerstvý inzerát"
   ],
   "reno_cost": 670000,
-  "sale_price": 6003850,
+  "sale_price": 6014925,
   "source": "sreality.cz",
   "title": "Prodej bytu 2+kk 67 m²",
   "town": "Pardubice",
-  "tx_cost": 300192,
+  "tx_cost": 300746,
   "url": "https://www.sreality.cz/detail/prodej/byt/2+kk/pardubice-polabiny-belehradska/992018508"
  },
  "sreality-999247948": {
